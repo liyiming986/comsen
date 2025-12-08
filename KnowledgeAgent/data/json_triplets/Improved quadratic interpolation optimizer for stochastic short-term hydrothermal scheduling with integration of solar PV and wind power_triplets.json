@@ -1,0 +1,32 @@
+[
+  {
+    "subject": "QIO",
+    "predicate": "exhibits limitations when addressing",
+    "object": "highly nonlinear and multidimensional problems",
+    "source_text_id": "Improved quadratic interpolation optimizer for stochastic short-term hydrothermal scheduling with integration of solar PV and wind power.json_2"
+  },
+  {
+    "subject": "highly nonlinear and multidimensional problems",
+    "predicate": "cause",
+    "object": "stagnation, susceptibility to local optima, low diversity, and premature convergence",
+    "source_text_id": "Improved quadratic interpolation optimizer for stochastic short-term hydrothermal scheduling with integration of solar PV and wind power.json_2"
+  },
+  {
+    "subject": "three enhancement strategies",
+    "predicate": "aim to refine",
+    "object": "traditional QIO",
+    "source_text_id": "Improved quadratic interpolation optimizer for stochastic short-term hydrothermal scheduling with integration of solar PV and wind power.json_2"
+  },
+  {
+    "subject": "three enhancement strategies",
+    "predicate": "aim to bolster",
+    "object": "its exploration and exploitation capabilities",
+    "source_text_id": "Improved quadratic interpolation optimizer for stochastic short-term hydrothermal scheduling with integration of solar PV and wind power.json_2"
+  },
+  {
+    "subject": "the inclusion of renewable generation units by IQIO",
+    "predicate": "yields reductions in",
+    "object": "costs and emissions",
+    "source_text_id": "Improved quadratic interpolation optimizer for stochastic short-term hydrothermal scheduling with integration of solar PV and wind power.json_2"
+  }
+]

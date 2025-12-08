@@ -1,0 +1,1995 @@
+{
+  "file_name": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.pdf",
+  "total_pages": 13,
+  "content": [
+    {
+      "page_number": 1,
+      "text": "Improved performance of SnS/\nMWCNT heterostructures for \nphotocatalytic, energy generation \nand supercapacitors applications",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 128.31288146972656,
+        "x1": 544.4755859375,
+        "y1": 249.2788848876953
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "P. Sakthi1, J. Uma2, B. Balraj3 & K. Arulvendhan4",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 254.92877197265625,
+        "x1": 369.5325012207031,
+        "y1": 267.43280029296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Semiconductor/graphene allotropes have shown remarkable performance in energy applications \nin recent years. Efficient visible-light-performance SnS/MWCNT photocatalytic heterostructured \nnanomaterials were prepared using a simple ultrasonic technique. A tetragonal MWCNT crystal \nstructure and an orthorhombic SnS crystal structure were identified in the composite material \nthrough structural research. The uniformly distributed 5 nm SnS nanoparticles on the MWCNT \nnanosheet surface were visible in TEM images.The addition of SnS nanoparticles to MWCNT resulted \nin improved visible-light absorption, as proven by UV-vis absorption spectroscopy tests, highlighting \nits technological significance. The composites produced greater supercapacitance of 1611.89 F/g, \n1523.89 F/g, and 1453.2 F/g for 0.5 A/g current density for various concentrations of MWCNT, according \nto electrochemical measurements. The higher efficiency of 13.1% was evident in photovoltaic \nexperiments using the nanocomposite.It also exhibited an excellent photodegradation efficiency of \nabout 90%. It was found that the nanocomposite’s efficiency was greater than that of pure SnS and \nMWCNT.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 276.40399169921875,
+        "x1": 556.0509643554688,
+        "y1": 419.12298583984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Keywords  DSSC solar cell, Supercapacitor, Photocatalyst, SnS, MWCNT",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 426.9559020996094,
+        "x1": 424.2218017578125,
+        "y1": 439.71588134765625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Organic contaminants are commonly destroyed using semiconducting photocatalysts. TiO2 is one kind \nof semiconducting photocatalyst that is a focal material for photodegradation of dye. However, the high \nrecombination rate of electrons and holes limits its photo-efficiency and photo-response activity. Moreover, \nits broad energy gap (3.0- 3.2 eV) is only sensitive to UV light.For visible light-responsive photocatalysis, new \nphotocatalysts are therefore needed. As a result, novel photocatalysts are required for visible light-responsive \nphotocatalytic applications. Metal sulphides, being a major semiconductor, have been employed in a variety of \napplications, including laser communication1 and LEDs, hydrogenation processes2, CO-shift reactions3, and \nnon-linear optical features4 due to their quantum size effect. Metal sulphides’ photocatalytic characteristics have \nattracted a lot of attention in recent years.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 449.57489013671875,
+        "x1": 556.2430419921875,
+        "y1": 541.7158813476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Tin sulphide (SnS) is an orthogonal semiconductor material belonging tothe chalcogenides group with a \n1.3 eV direct bandgap, which has good response in optoelectronics, photovoltaics, and the anode applications \nof lithium-ion batteries5-9. It offers advantages such as a more visible absorption coefficient (> 104 cm− 1), strong \ncarrier mobility, and p-type electrical conductivity. In addition to being less toxic, tin and sulphur are both \nabundant in the Earth’s crust.Solar cells with thin films based on SnS have made significant progress in recent \nyears, with device efficiency reaching 4.36%10. Photocatalytic capabilities of SnS nanostructures, on the other \nhand, are rarely mentioned in the literature.Because of its excellent physical and chemical properties, SnS has \narisen as a promising material in supercapacitor applications11-13.",
+      "bbox": {
+        "x0": 155.9053955078125,
+        "y0": 539.5748901367188,
+        "x1": 556.2462158203125,
+        "y1": 621.7158813476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Carbon-based nanomaterials especially multiwalled carbon nanotubes have an immensive use as a substance \nfor the electrode in supercapacitor applications. Because of its transfer of ions and electronic conduction at \nthe electrodes, along with faster and reversible methods of charge transfer, supercapacitors can produce higher \npower per active material mass14–15. Carbon is a preferred electrode material for its better electrical conductivity \nand compatibility with electrolytes. The MWCNT exhibits good electrical conductivity; asits thin films have",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 619.5748901367188,
+        "x1": 556.2615356445312,
+        "y1": 671.7158813476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "1Department of Electronics and Communication Engineering, M Kumarasamy College of Engineering, Karur \n639113, India. 2Department of Electrical and Electronics Engineering, M Kumarasamy College of Engineering, Karur \n639113, India. 3Department of Electrical and Electronics Engineering, JCT College of Engineering and Technology, \nCoimbatore 641105, India. 4Department of Electrical and Electronics Engineering, SRM Institute of Science and \nTechnology, Ramapuram Campus, Chennai 600089, India. email: uma.jaga96@gmail.com",
+      "bbox": {
+        "x0": 155.8137969970703,
+        "y0": 688.4107666015625,
+        "x1": 555.9509887695312,
+        "y1": 739.0391845703125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "OPEN",
+      "bbox": {
+        "x0": 93.56829833984375,
+        "y0": 130.52537536621094,
+        "x1": 140.87229919433594,
+        "y1": 151.96337890625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Scientific Reports |        (2025) 15:22747 \n1\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "www.nature.com/scientificreports",
+      "bbox": {
+        "x0": 390.56890869140625,
+        "y0": 12.369770050048828,
+        "x1": 546.7947998046875,
+        "y1": 24.279769897460938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "also a larger surface area accessible for ions to adsorb onto, they consequently offer improved energy storage. \nDue to its good electron transfer properties16-18, it is also used in DSSCapplications.Multi-walled CNTs are \nexcellent adsorbents witha high surface area that createsmore number of active sites for pollutant photocatalytic \ndegradation19-21.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.140869140625,
+        "x1": 556.2741088867188,
+        "y1": 90.28186798095703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Despite the significance, SnS has limited electrical conductivity and cycling stability. Also, CNTs lack \nhomogeneous dispersion which in turn affects the supercapacitor performance. In the photocatalytic process, SnS \nhas reduced stability where CNTs encounter problems in functionalization. In DSSCs SnS faces light harvesting \nproblems due to its band alignment, and CNTs suffer from electron injection.Nowadays, nanocomposites and \nnanohybrids have been developed to address the challenges faced by independent nanomaterials. The metal \noxides or metal sulphides combined with carbon-based materials produced surface modifications that resulted \nin increased conductivity and stability. In recent years, these nanocomposites have emerged with extensive \nuse as electrode material for supercapacitors22-24, solar cell applications25,26, and dye degradation27,28. In this \npresent study, the challenges faced by SnS and CNT were encounteredin the fabrication of the SnS-MWCNT \nnanocomposite. This SnS-MWCNT with excellent electronic, and structural properties would increase the \nelectrical conductivity of the supercapacitors, and improved charge separation and its effective charge transport \nwould increase the light absorption in the DSSCs.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 88.140869140625,
+        "x1": 556.260009765625,
+        "y1": 210.28187561035156
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Photocatalytic activity\nThe photocatalytic mechanism of SnS/MWCNT nanocomposite is shown in Fig.  1.The semiconductor SnS \nabsorbs light energy and the electrons are excited from the valence (VB) to the conduction band (CB). Owing \nto the admirable electrical conductivity and better surface area, MWCNT accepts the high energy electrons \nfrom the CB of SnS. Superoxide radicals (·O2",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 217.52186584472656,
+        "x1": 556.2481689453125,
+        "y1": 272.4149169921875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "−) are created when the photoexcited electrons on the MWCNT \nbreakdown oxygen. The holes of SnS in the VB react with water to produce hydroxyl ions19. Thus, the produced \nsuperoxide anions and hydroxyl ions break down the organic pollutants such as dyes into smaller molecules \n(CO2 and H2O).",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 257.706298828125,
+        "x1": 556.2490844726562,
+        "y1": 302.4149169921875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Charge storage\nThe metal sulphide SnS undergoes redox reactions when in contact with an electrolyte. This redox reaction \ncauses both intercalation and deintercalation of electrolytic ions into the structure of SnS. Being an excellent \nconductor, MWCNT facilitates the quick electron flow to and from SnS. Moreover, MWCNT provides good \nstructural support that prevents SnS from agglomerating. The charging takes place when the electrons leave \nthe external circuit to the working electrode made of SnS/MWCNT nanocomposite.The positive ions of the \nelectrolytic solution either participate in the intercalation of SnS or the redox reaction. The discharging happens \nwhen SnS releases the ions into the electrolyte. The pseudo-capacitance behaviour of SnS and the conductive \nproperty of the MWCNT enable improved charge storage.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 307.52191162109375,
+        "x1": 556.2579956054688,
+        "y1": 400.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Experimental section\nMaterial fabrication\nMWCNTs (multi-walled carbon nanotubes) were first acquired from Ad-Nano Technologies in India. The \nMWCNTs were used in the tests without being purified in any way. MWCNTs of 0.05, 0.1, and 0.15 g were",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 408.56988525390625,
+        "x1": 556.2662353515625,
+        "y1": 452.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Fig. 1.  Photocatalytic mechanism in SnS/MWCNT nanocomposite.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 720.7960205078125,
+        "x1": 400.0456237792969,
+        "y1": 733.2520141601562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Scientific Reports |        (2025) 15:22747 \n2\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "distributed in separate 100 ml of concentrated HNO3 solution and then refluxed at 90 °C for 12 h to functionalize \nthe surfaces of CNTs. The CNTs were recovered by centrifugation after the reflux process and washed many times \nwith water to ensure neutrality. Finally, 60 ml water was added to the oxidized MWCNT/water combination. \nEach functionalized CNT solution was used to make the SnS decorated CNT preparation.In each container, 1 \nmM of SnCl2 and polyvinyl pyrrolidonein 2 g amounts were also well dissolved. The mixture was thoroughly \nsonicated until it yielded a homogenous solution.Under sonication conditions, to each mixture, Na2S of 1.2mM \ndissolved in 50 ml waterwas added. The sonication was maintained for another 20 min after the Na2S solution \nhad been completely added. An ultrasonicate bath with high-intensity running at 20 kHz and with a maximum \npower output of 500 W was used for the sonication. The resulting nanocomposites were separated from the \nmixture using centrifugation. Thus, unreacted compounds and soluble by-products were removed by washing \nthe collected nanocomposites many times with solvents such as ethanol, water, and acetone. The nanoparticles \nwere then dried at 100 °C for 2 h before being used for further testing.The pristine SnS nanoparticles were also \nsynthesized in the same protocol in the absence of carbon nanotubes.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.140869140625,
+        "x1": 556.2671508789062,
+        "y1": 180.28187561035156
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Characterization\nThe crystalline information of SnS QDs adorned MWCNTS was investigated using a model of X’pert Pro X-ray \ndiffractometer supplied by PANanalytical Products. Cu K radiation with an X-ray wavelength of 1.5406was \nemployed. The morphology of the SnS/MWCNT nanocomposite was obtained using a JEOL JEM-2010 model \n(Japan) high-resolution TEMwhich operates at 200 Kilovolts. Within the absorption spectrum between 200 \nand 800 nm, a Shimadzu-made UV-vis spectrophotometer (UV-3600) was used to record the nanocomposites’ \nabsorption spectra.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 187.52186584472656,
+        "x1": 556.2390747070312,
+        "y1": 260.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Electrochemical measurements\nThe electrochemistry applications of SnS/MWCNT QDs were investigated utilizing a three-electrode setup \nand an electrochemical cyclic voltammetry analyzer (Princeton applied research equipment). Platinum wire \nas counter electrode, Ag/AgCl as reference electrode, and SnS QDs-adorned MWCNT nanosheets covered \nITO substrates(working electrodes) were used in the electrochemical tests. The electrolyte solution used for all \nelectrochemical reactions was an aqueous solution containing 1 M of KCl.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 267.52191162109375,
+        "x1": 556.25439453125,
+        "y1": 330.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Fabrication of DSSCs\nSnS QDs adorned MWCNT nanosheets were used to make dye-sensitized solar cells. The photoelectrodes were \nmade of SnS and SnS nanocomposite, and the dye sensitizer of monolayer crystal structured such as N719 was \nemployed to form a covalent bond with the photoelectrode layers, enabling the local capture of light and the \nphotoexcited electrons to be obtained from the nanocomposite. In the DSSC fabrication, the counter electrode \nwas chosen as the Platinum-coated indium tin oxide (Pt-ITO) substrate. A 10 μm thickness was used for the \nphotoanode made of nanocomposite.Forthe fabrication of the DSSC, the sensitization time of the dye was about \n12–16 h.The Pt-ITO was placed above the framework of the device. A hot plate was used to heat the cell’s \nedges for 2 min at 100 degrees Celsius. After that, a polychemical sheet from Mitsui-Dupont Polychemical \nPECHM-1 m was used to seal the cell. In the DSSC, the electrochemical redox solution consists of a mixture of \npotassium iodide (KI) of 0.5 M and I2 in 4-tert-butylpyridine of 0.05 M. After thoroughly mixing the mixture \nwith an ultra-sonicator, a drop of the redox solution was inserted into the counter electrode through a drill hole.\nImmediately, the opening was sealed tightly. The final DSSC cell structure was 0.5 cm × 0.5 cm in size.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 337.52191162109375,
+        "x1": 556.2593994140625,
+        "y1": 470.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Visible light photocatalytic measurements\nThe visible light photocatalytic activities of ultrasonically SnS-decorated multi-walled carbon nanotubes were \ninvestigated using the methylene blue dye degradation process. To begin, a 100 ml of 20 ppm of methylene blue \ndye solution was prepared. The photocatalyst for the degradation process was made up of 40 mg of nanomaterials. \nThe light source for the responses was a 20 W LED light source obtained from Philips. Throughout the procedure, \na 5 ml dye mixture was collected at regular intervals. The solution was centrifuged, and the liquid above the \nprecipitate was studied using a UV spectrophotometer for dye absorption intensity.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 477.52191162109375,
+        "x1": 556.275390625,
+        "y1": 550.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Results and discussion\nXRD analysis\nThe crystalline information of SnS-decorated multi-walled carbon nanotubes was studied from the XRD \npatterns shown in Fig. 2. The hexagonal graphite structure was represented by the pattern in pristine MWCNT. \nThe (002), (100), and (101) diffractions of the hexagonal graphite structure wererelated to the peaks obtained \nat the two theta angle points of 26.09º, 42.86º, and 44.9º, as described elsewhere.The polycrystalline SnS \northorhombic single-phase system was shown by the XRD pattern generated was in accordance with standard \nJCPDS card number 39–035429. There were crystallographic planes (110), (121), (021), (101), (111), (131), (141), \n(002), (211), (003) and (042) that can be associated with the peaks observed at different 2θ positions of 22.04º, \n26.02º, 26.9º, 30.47º, 31.5º, 39.05º, 44.5º, 45.5º, 48.60º, and 56.62º. The orthorhombic crystal system with a pure \nphase might be the cause of inappropriate peaks in the pattern. The bigger crystalline peaks and the peak full \nwidth at half maximum are responsible for the sub-nanoscale crystalline size.The obtained XRD patterns of the \nnanocomposite also exhibited the same crystalline peaks of SnS nanoparticles. However, the intensity of the \ncrystalline peaks of the SnS nanoparticles has decreased and broadened with increasing concentration of CNT. \nBecause of the van der Waals forces, CNTs tend to form clusters at larger concentrations. These clusters lead to \nthe peak broadening shown in XRD is caused by the variations in the electronic and vibrational states of the \nCNT. Additionally, the aggregates cause the CNT to become less homogeneous which leads to peak broadening.\nTo ascertain the material’s, crystalline size, the Scherrer equation was applied. The peak broadening at higher",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 558.5698852539062,
+        "x1": 556.2643432617188,
+        "y1": 742.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Scientific Reports |        (2025) 15:22747 \n3\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "concentrations was also evidenced in the literature reported30. This indicates that the formation of smaller \nparticles for the higher CNT concentration is due to the availability of a vastly increased active surface area and \nnucleation sites presented for the SnS formation.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 542.4403686523438,
+        "x1": 556.2013549804688,
+        "y1": 575.01611328125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Morphological analysis\nField Emission Scanning Electron Microscopy (FESEM) and Transmission Electron Microscopy (TEM) were \nemployed to evaluate the morphological characteristics of the synthesized nanocomposites, as shown in Fig. 3. \nIn Figs. 3a, the interconnected nanoparticle architectures can be observed in pristine MWCNT. In addition to \nthe spherical morphology, rod-like structures are also present in the SnS-decorated MWCNTs, as shown in \nFig. 3b. Elemental analysis was performed using Energy Dispersive Spectroscopy (EDS), as shown in the Fig. 3c. \nThe analysis confirms the absence of impurities in the sample, and the elemental peaks are within the appropriate \nrange for the expected materials. The SnS nanoparticles exhibit a nanoparticulate structure with particle sizes \nranging from 5 to 20 nm, and an average particle size of approximately 7 nm, as confirmed in the inset of \nFig. 3e. The chemically functionalized MWCNTs are 15–30 nm in diameter and a few micrometers in length. \nTEM images (Fig. 3d,e) clearly show the homogeneous distribution of SnS nanoparticles on the surfaces of the \ncarbon nanotubes. The average particle size of the SnS nanoparticles decorated on the MWCNTs was around \n6–7 nm. Notably, no isolated SnS nanoparticles were observed, indicating that the MWCNTs were uniformly \ndecorated with SnS nanoparticles. Furthermore, it was possible to distinguish SnS nanoparticles attached to the \nCNT surfaces from those embedded within the CNTs.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 582.256103515625,
+        "x1": 556.256103515625,
+        "y1": 735.01611328125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Fig. 2.  XRD Patterns of MWCNT (JCPDS No. 96-101-1061), SNS nanoparticles (JCPDF No. 00-39-0354) and \nSnS decorated MWCNT.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 493.98590087890625,
+        "x1": 552.9647827148438,
+        "y1": 516.44189453125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Scientific Reports |        (2025) 15:22747 \n4\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Optical properties\nEnergy applications rely heavily on the optical characteristics of the semiconducting nanomaterial. The \nabsorbance spectraof SnS nanoparticle-decorated carbon nanotubes produced by the ultrasonication method \nwere examined in the 200–800 nm wavelength range, as shown in Fig. 4. Using pure acetone as the control \nsolvent, the nanoparticles were evenly dispersed throughout the acetone to provide a homogeneous solution \nfor recording absorption spectra. SnS nanoparticles generally show remarkable absorption characteristics \nand broad spectral responsiveness. The absorbance spectrum of the pristine MWCNT exhibited broad region \nabsorption in our measurement. The SnS nanoparticle deposited on the surfaces of the MWCNT exhibited \nenhanced spectral absorption in the visible region and UV region. Withan increase in the concentration of \nMWCNT, more absorption was realized in the specimens.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 406.3497009277344,
+        "x1": 556.2492065429688,
+        "y1": 509.10968017578125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Supercapacitor performance\nCyclic voltammetry and galvanostatic tests (charging and discharging techniques) were used to analyze the \nsupercapacitance behaviour of pure SnS, pure MWCNT, and their hybrid systems. We employed a 3 M KOH \nelectrolyte solution in our experiments to facilitate the electrochemical reactions. Figure 5a-c displays the curve \nproduced by cyclic voltammetry measurements the graph generated by cyclic voltammetry measurements \nof SnS, MWCNT, and SnS/MWCNT hybrid samples. The graphs are produced for all nanomaterials in the \nelectrode potential range of -0.3 V to 0.5 V at various scanning speeds between 10-50mV/s. The curve exhibited \nthe quasi-rectangular shapefor all specimens indicating how SnS, MWCNT, and SnS/MWCNT nanoparticle-\nbased electrodes behave in terms of electrical capacitance. The rectangular curves indicate that the produced \nnanocomposites have a double-layer capacitance type.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 516.3496704101562,
+        "x1": 556.259033203125,
+        "y1": 619.1096801757812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Using the formulae below, the graphs were used to calculate nanomaterials’ specific capacitance values31.",
+      "bbox": {
+        "x0": 167.90550231933594,
+        "y0": 616.5339965820312,
+        "x1": 541.442626953125,
+        "y1": 629.1096801757812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Cs =\n1\nmk (vf −vi)",
+      "bbox": {
+        "x0": 284.89910888671875,
+        "y0": 633.8326416015625,
+        "x1": 365.1306457519531,
+        "y1": 665.4793701171875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "vf\n∫\nvi",
+      "bbox": {
+        "x0": 368.01611328125,
+        "y0": 635.5603637695312,
+        "x1": 375.5142822265625,
+        "y1": 659.9730224609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "I (V ) dv",
+      "bbox": {
+        "x0": 377.6250915527344,
+        "y0": 639.6316528320312,
+        "x1": 409.26495361328125,
+        "y1": 652.3638916015625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Cs =\nS\nmk∆v",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 667.09912109375,
+        "x1": 371.17718505859375,
+        "y1": 689.1428833007812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "S stands for the area surrounded by the curve encircled by the cyclic voltammetry curve, k is the specific \ncapacitance, m is the solid mass, and v is the electrode potential. The obtained specific capacitance of the \nnanocomposite is represented as a graph in figure. 5(d) at various scanning rates. The graph depicts the link \nbetween numerous nanospecimens’ scanning rates and specific capacitance. The graph indicates that the",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 695.5059204101562,
+        "x1": 556.2366333007812,
+        "y1": 737.6469116210938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Fig. 3.  FESEM images of (a) MWCNT (b) SnS decorated MWCNT, (c) EDS analysis SnS decorated MWCNT, \nTEM images of (d-f) and SnS decorated MWCNT and (inset of e) Size Distribution SnS decorated MWCNT.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 357.1858825683594,
+        "x1": 552.4052734375,
+        "y1": 379.6418762207031
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Scientific Reports |        (2025) 15:22747 \n5\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "particular specific capacitance obtained at reduced scanning speeds is greater than that obtained at higher \nscanning rates in all nanospecimens. Increased OH- ion intercalation at lower scanning speeds might explain this. \nThe SnS/MWCNT hybrid nanospecimens produced higher specific capacitance than the bare SnS nanoparticles.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 378.91510009765625,
+        "x1": 556.2561645507812,
+        "y1": 411.05609130859375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Additionally, GCD experiments were carried out employing electrodes made of SnS/MWCNT hybrid \nnanospecimens. There were variations in the current density ranging from 0.5 A/g to 3.0 A/g, while the potential \nwindow was adjusted from − 0.3 to 0.5 V. The graphs developed as a consequence of this technique are shown in \nFig. 6a-c. Galvanostatic measurements were used to calculate the specific capacitances of the nanoparticles, with \nthe parameters discharge current density(I), discharge time (t), and measuring window(v) using the equation \nCp = I*t / m*v.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 408.91510009765625,
+        "x1": 556.2653198242188,
+        "y1": 471.05609130859375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "The specific capacitances of 1611.89 F/g, 1562.77 F/g, 1478.23 F/g, 1322 F/g and 1189.67 F/g for CN1.5, \n1523.89 F/g, 1467.76 F/g, 1398.45 F/g, 1299.98 F/g and 1021.89 F/g for CN1.0 and 1453.2 F/g, 1391.21 F/g, \n1313.78 F/g, 1211.21 F/g and 976.45 F/g for CN 0.5 for varying current densities of 0.5 A/g, 1.0 A/g, 1.5 A/g, \n2 A/g and 3 A/g were calculated. The values of specific capacitance are shown against the current density utilized \nin the experiment. The graph in Fig. 6d depicts how specific capacitance varies as current density changes. The \nhigh voltage drop resulted in a reduction in specific capacitance at greater current densities, according to the \ngraphs. This might be due to the inadequacy of the redox processesof the active hybrid nanospecimens.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 468.91510009765625,
+        "x1": 556.2562255859375,
+        "y1": 541.0560913085938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "The provided formulae were employed to compute the energy density and power density of the SnS/MWCNT \nhybrid nanospecimens-coated electrodes.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 538.9151000976562,
+        "x1": 556.18896484375,
+        "y1": 561.0560913085938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Pd = E/t",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 565.02490234375,
+        "x1": 367.63482666015625,
+        "y1": 580.8200073242188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Ed = 1/2 CV 2",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 582.4765014648438,
+        "x1": 377.8274230957031,
+        "y1": 599.1892700195312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Where Ed and Pd are the energy and power densities, respectively, and C, V, and t are the specific capacitance, \npotential window, and discharge duration. As demonstrated in Fig. 7, the values of power and energy densities \nobtained are in good alignment with the usual supercapacitor area. Several charging and discharging cycles \nwere used to test the stability and recycling capabilities of nanocomposite-covered electrodes. As a result of \nthe research, a graph of capacitance retention vs. cycle number was produced (Fig. 8). In our investigation, we \nconducted 1000 cycles and discovered that the samples had a low level of capacitance retention loss. After 1000 \ncharging and discharging cycles, the nanoparticles preserved 99.6% of their capacitance. This indicates that \nsupercapacitors produced from the SnS/MWCNT nanoparticles obtained will last longer.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 605.5521850585938,
+        "x1": 556.2630615234375,
+        "y1": 687.6931762695312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "The performance of SnS/MWCNT was compared with thatreported in the literature. It was predicted that the \nrGO@PANI produced a specific capacitance of 681 F/g at 1 A/g current density. After 5000 cycles of charging \nand discharging, rGO@PANI maintained a 91% capacitance retention32. Another work with graphene/PANI \ndelivered a specific capacitance of 838 F/g at 1 A/g with 93.7% retention over 5000 cycles33. 178 F/g of specific \ncapacitance was found when the electrochemical tests were performed with the electrode made of ZnO@",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 685.5521850585938,
+        "x1": 556.2222290039062,
+        "y1": 737.6931762695312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Fig. 4.  UV–vis absorption spectrum of the obtained SnS/MWCNT nanocomposites.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 340.0259094238281,
+        "x1": 459.41680908203125,
+        "y1": 352.4819030761719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Scientific Reports |        (2025) 15:22747 \n6\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "PdO/Pd nanocomposite34. A good specific capacitance of 267.5 F/g was delivered at 2 A/g for a mesoporous \nα-Fe2O3 nanowire electrode. It had a capacitance retention of around 87% after 2000 cycles35. The chemically \nmodified TiO2 nanorods showed a specific capacitance of 57.6 mF/Cm2 at 10mV/s36. It obtained an exceptional \ncapacitance retention rate of 91% over 10,000 charge-discharge cycles.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 436.2403869628906,
+        "x1": 556.2236938476562,
+        "y1": 478.81610107421875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "DSSC performance\nThe measured values of photocurrents of the fabricated devices and the accompanying J-V graphs are depicted \nin Fig. 9. The graph visibly illustrates the DSSCs created with different nanocomposites containing different \namounts of MWCNT have the same photovoltaic performance trend. Table 1 lists the photovoltaic performance \nparameters for all SnS/MWCNT hybrid nanospecimens-based DSSCs, including open circuit voltage (Voc), \nshort circuit current (Jsc), fill factor (FF), and efficiency (η).",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 486.0561218261719,
+        "x1": 556.253662109375,
+        "y1": 550.9490966796875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Fill factor (FF) = ImaxVmax",
+      "bbox": {
+        "x0": 283.0191955566406,
+        "y0": 555.5802001953125,
+        "x1": 409.7716979980469,
+        "y1": 570.72216796875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "IscVsc",
+      "bbox": {
+        "x0": 379.5611877441406,
+        "y0": 567.460205078125,
+        "x1": 403.1305847167969,
+        "y1": 576.6754150390625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Efficiency (η) in % = ∗Fill Factor ∗100%",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 579.7542114257812,
+        "x1": 444.6104431152344,
+        "y1": 598.4580688476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Imax constitutes the high current density, Vmax represents the high voltage, Isc represents the short circuit \ncurrent, Voc represents the open circuit potential, and Pin represents the light source’s input power.The input \npower was calculated by multiplying the values of Imax and Vmax. SnS/MWCNT nanocomposites with DSSCs \nhad a higher efficiency (13.1%) than DSSCs based on pristine SnS (12%) and pristine MWCNT (9%). Similar \nefficiency statistics have been reported in the works of literature37-39. The elevated voltage and the current \ndensity readingsachieved for the pure specimens can be ascribed to the improved efficiency of the SnS/MWCNT \nnanocomposite samples. Possible causes for this include charge carrier migration via the contacts as a result of \nenergy band interactions.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 601.9122314453125,
+        "x1": 556.2515869140625,
+        "y1": 684.05322265625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Photocatalytic performance\nThe temporal history of the MB removal is depicted in Fig. 10 when the reaction mixture was taken from the \nreactor at 10-minute intervals. With reaction time, the strength of the MB solution’s absorption peak, which \nwas centered at 664 nm, steadily decreased. Figure 10 (a-d) depict the photocatalytic degradation of MB for",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 691.293212890625,
+        "x1": 556.2607421875,
+        "y1": 734.0531616210938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Fig. 5.  CV curves of (a-c) SnS/MWCNT nanocomposites and (d) Specific Capacitance Values at different scan \nrates of SnS/MWCNT.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 387.785888671875,
+        "x1": 554.5003051757812,
+        "y1": 410.24188232421875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Scientific Reports |        (2025) 15:22747 \n7\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Fig. 7.  Energy density vs power density curve.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 681.0723266601562,
+        "x1": 323.0686340332031,
+        "y1": 693.5283203125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Fig. 6.  (a-c) Galvanostatic charging-discharging of SnS/MWCNT nanocomposites and (d) specific capacitance \nvalues at different current densities.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 376.1459045410156,
+        "x1": 556.4174194335938,
+        "y1": 398.6018981933594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Scientific Reports |        (2025) 15:22747 \n8\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "various materials. Among them, CN-1.5 is the most successful at removing MB, achieving 100% eradication in \n60 min under visible light.Therates of MB dye molecule photocatalytic degradation with different catalysts are \nas follows: SnS < CN-0.5 < CN-1.0 < CN-1.5.The present work is compared with other materials such as TiO2, \nZnTiO2 and Cd ZnTiO2 which produced a degradation efficiency of about 82%, 90% and 94% respectively40. \nN-ZnO/CD nanocomposite biosynthesized using organic soybean exhibited a degradation efficiency of 83.4%41 \nagainst MB dye. According to the findings, when enough SnS wasadded into CNTs, MB’s photocatalytic activity \nwas suppressed. The photocatalytic activity of the CN-1.5 photocatalyst was likewise evidently removed after \nfour cycles under identical testing conditions, indicating that it has high stability and performance. The plots of \nthe c/c0 vs. time graph and the ln(c/c0) vs. time are shown in Fig. 11.The mentioned chemical equations provide \nthe pathway of MB dye degradation.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 342.79510498046875,
+        "x1": 556.2589721679688,
+        "y1": 444.93609619140625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "SnS/MWCNT + hν →SnS (\ne−+ h+)",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 444.7239074707031,
+        "x1": 431.1769714355469,
+        "y1": 469.1048278808594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "SnS (e−) + O2 →SnS + .O−\n2",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 470.23419189453125,
+        "x1": 411.07354736328125,
+        "y1": 489.9341125488281
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": ".O−\n2 + H2O →OH.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 488.573486328125,
+        "x1": 386.9837341308594,
+        "y1": 507.27740478515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "h+ + H2O →H+ + .OH",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 502.3407897949219,
+        "x1": 399.7977600097656,
+        "y1": 525.3516845703125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "h+ + OH−.OH →",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 519.4620971679688,
+        "x1": 384.38861083984375,
+        "y1": 542.4729614257812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "MB dye + .OH →CO2 + H2O",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 539.3204345703125,
+        "x1": 412.624267578125,
+        "y1": 558.0242919921875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "MB dye + .O−\n2\n→CO2 + H2O",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 557.1607055664062,
+        "x1": 413.83624267578125,
+        "y1": 575.8645629882812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Conclusion\nThe more efficient visible light performance SnS/MWCNT photocatalytic heterostructured nanomaterials using \na simple ultrasonic technique was generated. Structure analysis of the composite materials revealed tetragonal \nMWCNT and orthorhombic SnS crystal structures. In TEM images, the 5 nm size SnS nanoparticles were \nequally scattered on the superficial layers of the MWCNT were evident. UV-vis absorption spectroscopy tests \nconfirmed the boosted visible absorption in MWCNT following the loading of SnS nanoparticles, demonstrating \nthe technical importance. Electrochemical tests demonstrated that the composites at different concentrations \nhad greater supercapacitance values of 1611.89 F/g, 1523.89 F/g and 1453.2 F/g than pure SnS nanoparticles. \nAdditionally, we have shown a higher efficiency of 13.1%in photovoltaic experiments due to the heterostructures \nof the nanocomposite. Furthermore, hybrid nanoparticles outperformed conventional nanoparticles in terms of \nvisible light photocatalytic degradations of MB dye. The present work can also be extended by optimizing the \nsynthesis methods involving spray pyrolysis, hydrothermal methods, or roll-to-roll fabrication. SnS/MWCNT \ncan also explored in the development of flexible sensors. Further, research may be conducted to improve the \nsurface chemistry between SnS and MWCNT which will boost the efficient charge transfer and thereby improve \nthe device performance.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 580.9537963867188,
+        "x1": 556.2752075195312,
+        "y1": 734.665771484375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Fig. 8.  Capacitive retention for the SnS/MWCNT nanocomposites.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 303.9058837890625,
+        "x1": 397.5616149902344,
+        "y1": 316.36187744140625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Scientific Reports |        (2025) 15:22747 \n9\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "DSSC Sample",
+      "bbox": {
+        "x0": 159.04620361328125,
+        "y0": 481.5281982421875,
+        "x1": 199.20449829101562,
+        "y1": 491.2161865234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Concentration\nof CNT",
+      "bbox": {
+        "x0": 206.2913055419922,
+        "y0": 474.0281982421875,
+        "x1": 249.0263214111328,
+        "y1": 491.2161865234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Jsc\n(mA/cm2)",
+      "bbox": {
+        "x0": 256.11248779296875,
+        "y0": 474.0281982421875,
+        "x1": 285.4770812988281,
+        "y1": 491.2161865234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Voc\n(V)\nFill Factor",
+      "bbox": {
+        "x0": 292.5636901855469,
+        "y0": 474.0281982421875,
+        "x1": 341.5173645019531,
+        "y1": 491.2161865234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Efficiency\nη%",
+      "bbox": {
+        "x0": 348.60418701171875,
+        "y0": 474.0281982421875,
+        "x1": 377.2621765136719,
+        "y1": 491.2161865234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "CN-0.5\n0.05 g\n12.14\n0.84\n0.45\n12.1",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 493.4696960449219,
+        "x1": 360.28106689453125,
+        "y1": 502.9126892089844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "CN-1\n0.1 g\n12.25\n0.86\n0.46\n12.5",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 505.3050842285156,
+        "x1": 360.28106689453125,
+        "y1": 514.7481079101562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "CN-1.5\n0.15 g\n12.88\n0.88\n0.47\n13.1",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 517.0270385742188,
+        "x1": 360.28106689453125,
+        "y1": 526.4700317382812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Table 1.  Parameters associated with DSSC calculated from JV curves.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 536.0018920898438,
+        "x1": 406.4159240722656,
+        "y1": 548.4578857421875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Fig. 9.  Current density vs voltage curve for SnS/MWCNT nanocomposites.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 431.22589111328125,
+        "x1": 427.20660400390625,
+        "y1": 443.681884765625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Scientific Reports |        (2025) 15:22747 \n10\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Data availability\nThe data generated and analysed during the current study are available from the corresponding author on rea­\nsonable request.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 678.1077270507812,
+        "x1": 554.1734008789062,
+        "y1": 711.8197021484375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Received: 11 August 2024; Accepted: 13 June 2025",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 720.7396850585938,
+        "x1": 331.4695739746094,
+        "y1": 732.189208984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Fig. 11.  C/C0 Vs time graph (a) ln (C/C0) Vs time graph (b) of various nanocomposites.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 639.1522827148438,
+        "x1": 475.53436279296875,
+        "y1": 651.6082763671875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Fig. 10.  Photocatalytic degradation of MB dye using SnS/MWCNT nanocomposites and pristine SnS.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 422.9458923339844,
+        "x1": 521.5536499023438,
+        "y1": 435.4018859863281
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Scientific Reports |        (2025) 15:22747 \n11\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "References\n\t 1.\t Wang, L., Sun, Q. & Li, J. Recent progress on sulfide infrared nonlinear optical materials with large SHG response and wide band",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 70.82701110839844,
+        "x1": 555.8486938476562,
+        "y1": 92.39897155761719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "gap. Chin. J. Struct. Chem. Volume. 42 (1), 100013 (2023).\n\t 2.\t Aleksey Pimerzin, A., Savinov, A. & Vutolkina Anna Makova 1, Aleksandr glotov, Vladimir Vinokurov and Andrey pimerzin,",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 90.41887664794922,
+        "x1": 555.916748046875,
+        "y1": 109.19902038574219
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "transition metal Sulfides- and noble metal-Based catalysts for N-Hexadecane hydro isomerization: A study of poisons tolerance. \nCatalysts 10, 594 (2020).\n\t 3.\t Xing, M. et al. Metal sulfides as excellent Co-catalysts for H2O2 decomposition in advanced oxidation processes. Chem 4 (6),",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 107.48148345947266,
+        "x1": 555.8790893554688,
+        "y1": 136.17649841308594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "1359–1372 (2018).\n\t 4.\t Liu, B. W. et al. Syntheses, structures, and Nonlinear-Optical properties of metal sulfides Ba2Ga8MS16 (M = Si, Ge),Inorganic",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 132.68138122558594,
+        "x1": 555.8778076171875,
+        "y1": 152.9764862060547
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Chemistry, 54 (3), 976–981 (2015).\n\t 5.\t Koteeswara Reddy, N., Devika, M. & Gopal, E. S. R. Review on Tin (II) sulfide (SnS) material: synthesis, properties, and applications.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 149.218994140625,
+        "x1": 555.921142578125,
+        "y1": 167.99900817871094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Crit. Reviews Solid State Mater. Sci. 40 (6), 359–398 (2015).\n\t 6.\t Hegde, S. S., Venkatesh Prashantha, R., Murahari, B., Fernandes, J. & Ramesh, K. Synthesis, thermal stability and structural",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 166.01898193359375,
+        "x1": 555.9000854492188,
+        "y1": 184.7988739013672
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "transition of cubic SnS nanoparticles. J. Alloys Compd. 820, 153116 (2020).\n\t 7.\t Himani Chauhan, Manoj, K., Singh, S. A., Hashmi, S. & Deka Synthesis of surfactant-free SnS nanorods by a solvothermal route",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 182.81903076171875,
+        "x1": 555.8909912109375,
+        "y1": 201.59898376464844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "with better electrochemical properties towards supercapacitor applications. RSC Adv. 5 (22), 17228–17235 (2015).\n\t 8.\t Kane, J., Norton, F., Alam, D. J. & Lewis A review of the synthesis, properties, and applications of bulk and two-dimensional tin (II)",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 199.6190185546875,
+        "x1": 555.8574829101562,
+        "y1": 218.3989715576172
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "sulfide (SnS),Appl. Sci.  11 (5) 2062. (2021).\n\t 9.\t Parmar, R. J., Solanki, V. R. & Pathak, R. J. M.D.Parmar, Synthesis and characterization tin sulphide nanoparticles, AIP Conference.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 216.41888427734375,
+        "x1": 555.8917236328125,
+        "y1": 235.1990203857422
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Proceedings. 1837 040023, (2017).\n\t10.\t Sinsermsuksakul, P. et al. Overcoming efficiency limitations of SnS-based solar cells. Adv. Energy Mater. 4, 1400496 (2014).\n\t11.\t Dar, M. A., Bhat, M. Y., Mala, N. A., Rather, H. A. & Venkatachalam, S. Nagarajan Srinivasan, Structural, morphological and",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 233.218994140625,
+        "x1": 555.8350830078125,
+        "y1": 260.39898681640625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "supercapacitor applications of SnS nanomaterials prepared in three different types of solvents, Materials Today: Proceedings, 66 \n(4), 1689–1698, (2022).\n\t12.\t Dar, M. A., Govindarajan, D. & Dar, G. N. Facile synthesis of SnS nanostructures with different morphologies for supercapacitor",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 258.41888427734375,
+        "x1": 555.8757934570312,
+        "y1": 285.5989990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "and dye-sensitized solar cell applications. J. Mater. Sci.: Mater. Electron. 32, 20394–20409 (2021).\n\t13.\t Ansari, M. Z. et al. Enhanced activity of highly conformal and layered Tin sulfide (SnSx) prepared by atomic layer deposition",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 283.6190185546875,
+        "x1": 555.8843383789062,
+        "y1": 302.3990173339844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "(ALD) on 3D metal scaffold towards high performance supercapacitor electrode. Sci. Rep. 9, 10225 (2019).\n\t14.\t Kyle Jiang & Gerhardt, R. A. Fabrication and supercapacitor applications of multiwall carbon nanotubes. J. Carbon Res., 7(4),",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 300.41900634765625,
+        "x1": 555.8759765625,
+        "y1": 319.1990051269531
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "(2021).\n\t15.\t Korkmaz, S. et al. MWCNT/Ruthenium hydroxide aerogel supercapacitor production and investigation of electrochemical",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 317.4814758300781,
+        "x1": 555.893798828125,
+        "y1": 335.9990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "performances. Sci. Rep. 12, 12862 (2022).\n\t16.\t Younas, M., Gondal, M. A., Dastageer, M. A. & Harrabi, K. Efficient and cost-effective dye-sensitized solar cells using MWCNT-",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 334.0190124511719,
+        "x1": 554.1378784179688,
+        "y1": 352.79901123046875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "TiO2 nanocomposite as photoanode and MWCNT as Pt-free counter electrode. Sol. Energy. 188, 1178–1188 (2019).\n\t17.\t Umer Mehmood, A., Ishfaq, M. & Sufyan Nanocomposites of Multi-walled carbon nanotubes and titanium dioxide (MWCNTs/",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 350.8190002441406,
+        "x1": 554.147705078125,
+        "y1": 369.5989990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "TiO2) as affective counter electrode materials for Platinum-free Dye-Sensitized solar cells (DSSCs). Sol. Energy. 220, 949–952 \n(2021).\n\t18.\t Al-Marzouki, F. M., Abdalla, S. & Al-Ameer, S. Volume, Dye sensitized solar cells with Low- cost carbon nanotubes electrodes.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 367.6190185546875,
+        "x1": 555.8816528320312,
+        "y1": 394.79901123046875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Adv. Mater. Sci. Eng., (2016).\n\t19.\t Farzaneh Hosseini, AlibakhshKasaeian, F., Pourfayaz, M., Sheikhpour, D. & Wen Novel ZnO-Ag/MWCNT nanocomposite for the",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 392.9839782714844,
+        "x1": 555.876220703125,
+        "y1": 411.5989990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "photocatalytic degradation of phenol. Mater. Sci. Semiconduct. Process. 83, 175–185 (2018).\n\t20.\t Mousa Farhadian, P., Sangpour & Hosseinzadeh, G. Preparation and photocatalytic activity of WO3–MWCNT nanocomposite for",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 409.6190185546875,
+        "x1": 555.8702392578125,
+        "y1": 430.176513671875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "degradation of naphthalene under visible light irradiation. RSC Adv., 6 (45), (2016).\n\t21.\t Sedigheh & Abbasi Improvement of photocatalytic decomposition of Methyl orange by modified mwcnts, prediction of degradation",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 426.41900634765625,
+        "x1": 555.9124145507812,
+        "y1": 445.1990051269531
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "rate using statistical models. J. Mater. Sci.: Mater. Electron. 32, 14137–14148 (2021).\n\t22.\t Jagtap, K. & Barde, R. Kailash Nemade and sandeep waghuley, graphene/zno hybrid nanocomposite electrode material for High-",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 443.218994140625,
+        "x1": 555.9144897460938,
+        "y1": 461.9990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "performance supercapacitor application, J. Electronic Mater. (2024).\n\t23.\t Pazhamalai, P., Krishnan, V. & Saleem, M. M. et al. Investigating composite electrode materials of metal oxides for advanced energy",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 460.1839904785156,
+        "x1": 555.8472290039062,
+        "y1": 478.79901123046875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "storage applications. Nano Convergence, 11(30), (2024).\n\t24.\t Yi, S., Wang, L., Li, X. Z. C., Xu, Y. & Wang, K. Xianzhong sun and Yanwei Ma recent advances in Mxene- based nanocomposites",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 476.8190002441406,
+        "x1": 555.8489990234375,
+        "y1": 495.5989990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "for supercapacitors. Nanotechnology, 34 (43), (2023).\n\t25.\t Kaniz Fatima, A. H., Pandith, T., Manzoor & Qureashi, A. DFT Studieson a MetalOxide@graphene-decorated D – π1–π2–A Novel",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 493.6190185546875,
+        "x1": 555.8731079101562,
+        "y1": 512.3989868164062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "multi-junction light-harvesting system for efficientdye-sensitized solar cell applications ACS Omega  8 (9), 8865–8875, 2023. \n(2023).\n\t26.\t Ramesh, T. & Madhavi V,Nanocomposite materials for Dye-Sensitized solar cells. In: (eds Malik, J. A. & Sadiq Mohamed, M. J.)",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 510.41900634765625,
+        "x1": 555.9055786132812,
+        "y1": 537.5989990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Modern Nanotechnology. (Springer, 2023).\n\t27.\t Suresh, R., Gnanasekaran, L., Rajendran, S., Soto-Moscoso, M. & Chen, W. H. PauLoke show, Kuan shiongkhoo,application of",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 535.8815307617188,
+        "x1": 555.8634643554688,
+        "y1": 554.3989868164062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "nanocomposites in integrated photocatalytic techniquesfor water pollution remediation. Environ. Technol. Innov. 31,103149, 2023.\n\t28.\t Zhihan Yu, F. & Li QuanjunXiang,Carbon dots-based nanocomposites for heterogeneous photocatalysis. J. Mater. Sci. Technol.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 552.4190063476562,
+        "x1": 555.8757934570312,
+        "y1": 571.1990356445312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "175, 244–257 (2024).\n\t29.\t Mukherjee, A. & Mitra, P. Structural and optical characteristics of SnS thin film prepared by SILAR. Mater. Science-Poland. 33 (4),",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 569.218994140625,
+        "x1": 555.873779296875,
+        "y1": 587.9990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "847–851 (2015).\n\t30.\t Hadianfard, M. J., Alizadeh, M. & Moradzaman, M. Effects of Chemical and Mechanical Funtionalization of Carbon Nanotubes on",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 586.281494140625,
+        "x1": 555.9026489257812,
+        "y1": 604.7988891601562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "the Behavior of a CNT/Phenolic Nanocomposite, Bol (Grupo Español Carbón, 2019).\n\t31.\t Parvin Asen, M., Haghighi, S., Shahrokhian, N. & Taghavinia One step synthesis of SnS2-SnO2 nano-heterostructured as an",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 602.9840087890625,
+        "x1": 555.8688354492188,
+        "y1": 623.3765258789062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "electrode material for supercapacitor applications. J. Alloys Compd. 782, 38–50 (2019).\n\t32.\t Zhang, J. M. et al. Jie tang,high ratecapability electrode from a ternary composite of nanodiamonds/reduced graphene oxide@pani",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 619.6190185546875,
+        "x1": 555.8787231445312,
+        "y1": 638.3989868164062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "forelectrochemical capacitors. Chem. Phys. Volume 526, (2019).\n\t33.\t Yu, H. et al. Facile fabrication and energystorage analysis of graphene/pani paper electrodes for supercapacitor application.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 636.4188842773438,
+        "x1": 555.8831787109375,
+        "y1": 655.1990356445312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Electrochim. Acta. 253, 239–247 (2017).\n\t34.\t Irum Shaheen, K. S., Ahmad, C., Zequine, R. K. & Gupta Andrew GThomas and Mohammad Azad malik, facile ZnO-based",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 653.218994140625,
+        "x1": 555.8333740234375,
+        "y1": 671.9990234375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "nanomaterial and its fabrication as asupercapacitor electrode: synthesis, characterization and electrochemical studies. RSC Adv. \n11, 23374–23384 (2021).\n\t35.\t Wu, H. et al. Preparation and electrochemical properties of mesoporous α-Fe2O3 nanowires for supercapacitor application. J.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 670.1839599609375,
+        "x1": 555.8909301757812,
+        "y1": 698.9765014648438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Mater. Sci: Mater. Electron. 34, 1098 (2023).\n\t36.\t Elshahawy, A. M. et al. Surface-Engineered TiO2 for High-Performance flexible supercapacitor applications. J. Mater. Sci: Mater.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 695.218994140625,
+        "x1": 555.89013671875,
+        "y1": 715.7764892578125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Electron. 52, 1347–1356 (2023).\n\t37.\t Chen, X., Hou, Y., Zhang, B., Xiao, H. Y. & Yang, H. G. Low-cost SnSx counter electrodes for dye-sensitized solar cells. Chem.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 712.0189819335938,
+        "x1": 555.8912963867188,
+        "y1": 730.7988891601562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Commun. 49 (51), 5793–5795 (2013).",
+      "bbox": {
+        "x0": 168.66160583496094,
+        "y0": 728.8190307617188,
+        "x1": 280.5086975097656,
+        "y1": 739.1990356445312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "Scientific Reports |        (2025) 15:22747 \n12\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 12,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "38.\t Jitendra, P., Sawant, R. B. & Kale CZTS counter electrode in dye-sensitized solar cell: enhancement in photo conversion efficiency",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.53391647338867,
+        "x1": 555.8994140625,
+        "y1": 58.65141677856445
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "with morphology of TiO2 nanostructured thin films. J. Solid-State Electrochem. 24 (2), 461–472 (2020).\n\t39.\t Raveena, J., Manikandan, V. S., Bakiyaraj, G. & Navaneethan, M. Co substituted SnS2 nanoflakes performed as cost-effective",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 56.67137908935547,
+        "x1": 555.8780517578125,
+        "y1": 77.22892761230469
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "counter electrode for DSSC applications. J. Mater. Sci.: Mater. Electron. 33, 8987–8994 (2021).\n\t40.\t Khan, S. et al. TiO2 and its binary ZnTiO2 and ternary CdZnTiO2 nanocompositesas efficient photocatalystsfor the organic dyes",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 73.47142791748047,
+        "x1": 555.896728515625,
+        "y1": 94.02891540527344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "degradation. Appl. Water Sci. 12, 118 (2022).\n\t41.\t Ayu, D. G., Gea, S., Andriayani, D. J. & Telaumbanua Averroes Fazlur Rahman piliang, Mahyuni harahap, Zhihao yen, Ronn",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 90.27141571044922,
+        "x1": 555.82470703125,
+        "y1": 109.05137634277344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Goei and Alfred Iing Yoong tok, photocatalytic degradation of methylene blue using N-Doped zno/carbon Dot (N-ZnO/CD) \nnanocomposites derived from organic soybean. ACS Omega, 8(17),2023.",
+      "bbox": {
+        "x0": 168.6614990234375,
+        "y0": 107.33390045166016,
+        "x1": 555.878662109375,
+        "y1": 125.85142517089844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Author contributions\nSakthi P: Visualization, Investigation, Writing- Original draft preparation. Uma J: Software, Validation, Super­\nvision, Data curation. Balraj B: Software, Methodology, Writing- Reviewing and Editing. Arulvendhan K: Con­\nceptualization, Methodology.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 134.67942810058594,
+        "x1": 554.1734008789062,
+        "y1": 178.3914337158203
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Declarations",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 186.67942810058594,
+        "x1": 215.7014923095703,
+        "y1": 199.78042602539062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Competing interests\nThe authors declare no competing interests.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 208.67942810058594,
+        "x1": 312.1698303222656,
+        "y1": 232.3914337158203
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Additional information\nCorrespondence and requests for materials should be addressed to J.U.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 240.67942810058594,
+        "x1": 411.1772766113281,
+        "y1": 264.39141845703125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Reprints and permissions information is available at www.nature.com/reprints.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 266.9811096191406,
+        "x1": 445.5758972167969,
+        "y1": 279.4371032714844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Publisher’s note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and \ninstitutional affiliations.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 282.0267028808594,
+        "x1": 556.1767578125,
+        "y1": 304.4826965332031
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Open Access   This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives \n4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in \nany medium or format, as long as you give appropriate credit to the original author(s) and the source, provide \na link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have \npermission under this licence to share adapted material derived from this article or parts of it. The images or \nother third party material in this article are included in the article’s Creative Commons licence, unless indicated \notherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence \nand your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to \nobtain permission directly from the copyright holder. To view a copy of this licence, visit ​h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​\nn​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/​.​",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 308.0267028808594,
+        "x1": 556.2488403320312,
+        "y1": 410.4826965332031
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "© The Author(s) 2025",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 419.1416931152344,
+        "x1": 236.54551696777344,
+        "y1": 431.2826843261719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "Scientific Reports |        (2025) 15:22747 \n13\n| https://doi.org/10.1038/s41598-025-07281-2",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 13,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    }
+  ]
+}

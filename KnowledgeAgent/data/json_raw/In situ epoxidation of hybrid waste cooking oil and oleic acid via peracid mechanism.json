@@ -1,0 +1,2931 @@
+{
+  "file_name": "In situ epoxidation of hybrid waste cooking oil and oleic acid via peracid mechanism.pdf",
+  "total_pages": 11,
+  "content": [
+    {
+      "page_number": 1,
+      "text": "In situ epoxidation of hybrid waste \ncooking oil and oleic acid via \nperacid mechanism",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 128.31288146972656,
+        "x1": 548.3729248046875,
+        "y1": 219.2788848876953
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Azmi Roslan1, Mohd Jumain Jalil1, Intan Suhada Azmi1, Nabila Sofea Aznizam1, \nSiti Aisyah Mustapha1, Asiah Nusaibah Masri2, Nabisab Mujawar Mubarak3,4,5 & \nAhmad Hosseini-Bandegharaei6,7",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 224.92877197265625,
+        "x1": 506.40789794921875,
+        "y1": 261.43280029296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "The increasing generation of waste cooking oil (WCO) poses significant environmental challenges, \nmaking its valorization essential for sustainable waste management. This research investigates \nthe in situ peracid method for epoxidizing a hybrid mixture of oleic acid and waste cooking oil. A \nnovel approach is proposed by utilizing hybrid raw materials in the presence of natural zeolite as a \ncatalyst to enhance epoxidation efficiency. The signal-to-noise (S/N) ratio analysis in Taguchi method \nshowed that the optimum process parameters for production of epoxidized hybrid oleic acid and \nwaste cooking oil to the response of relative conversion to oxirane (RCO) with determination of \noxirane oxygen content (OOC) was maximum (50%) under following conditions: temperature of \n50 °C, stirring at 100 rpm, and a molar ratio 1:1 with formic acid. After 100 iterations, the reaction \nrate constant based on optimized epoxidized hybrid oleic acid and waste cooking oil production was \nobtained as follows: k11 = 13.45 mol⋅L−1⋅min−1, k12 = 14.08 mol⋅L−1⋅min−1, k2 = 0.023 mol⋅L−1⋅min−1, and \nk3 = 0.025 mol⋅L−1⋅min−1.This discovery helps reduce waste, turns used cooking oil into a valuable \ncommodity, and offers insight into reaction kinetics, a critical concept for industrial applications that is \nenvironmentally friendly.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 270.40399169921875,
+        "x1": 553.6471557617188,
+        "y1": 424.12298583984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Keywords  Epoxidation, Biomass conversion, Kinetic model, Waste cooking oil",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 431.9559020996094,
+        "x1": 445.92974853515625,
+        "y1": 444.71588134765625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Global palm oil production is projected to reach 78–79 million metric tons in 2023/24, representing a 10% \nincrease from the previous year1. This steady production growth ensures a consistent and abundant palm oil \nsupply, making it a viable and sustainable feedstock for industrial applications such as epoxidation. Malaysia is \nthe second largest palm oil producer globally, providing approximately one-third of the world’s palm oil supply. \nPalm oil represents a significant industry in Malaysia, contributing 2.4% to the country’s total gross domestic \nproduct (GDP)2. Malaysia’s domestic palm oil consumption saw a rise to approximately 3.37 million metric tons \nin 2022. This figure is anticipated to climb due to population expansion and consumer favouritism for palm \noil cooking oil3. However, improperly discarding waste cooking oil (WCO) can lead to notable environmental \nissues like clogging drains and sewers and contaminating water or soil. WCO is classified as hazardous waste due \nto these potential problems4. The oil is frequently poured into drains, causing harm to the ecological balance of \nrivers and seas5.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 454.57489013671875,
+        "x1": 556.2669677734375,
+        "y1": 566.7158813476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Globally, waste cooking oil (WCO) production surpasses 29 million tons annually, with improper disposal \ncontributing to environmental pollution and health hazards6. Converting WCO into high-value products like \nepoxides supports sustainability while mitigating waste-related issues. Oleic acid, a highly reactive unsaturated \nfatty acid, enhances epoxidation efficiency and oxirane yield when combined with WCO. The growing demand \nfor sustainable and environmentally friendly chemical processes necessitates the exploration of alternative \ncatalysts that minimize ecological impact. While synthetic zeolites are widely recognized for their catalytic",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 564.5748901367188,
+        "x1": 556.233642578125,
+        "y1": 626.7158813476562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "1School of Chemical Engineering, College of Engineering, Universiti Teknologi MARA (UiTM) Cawangan Johor, \nKampus Pasir Gudang, Masai 81750, Johor, Malaysia. 2Faculty of Chemical and Energy Engineering, Universiti \nTeknologi Malaysia, 81310 Johor Bahru, JohorKuala Lumpur, Malaysia. 3Chemical and Energy Engineering, \nFaculty of Engineering, Universiti Teknologi Brunei, Jalan Tungku Link Gadong, BE1410, Bandar Seri Begawan, \nBrunei Darussalam. 4Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical \nand Technical Sciences, Chennai, India. 5Department of Chemistry, School of Chemical Engineering and Physical \nSciences, Lovely Professional University, Jalandhar, Punjab, India. 6Faculty of Chemistry, Semnan University, \nSemnan, Iran. 7Centre for Research Impact & Outcome, Chitkara University, Rajpura 140401, Punjab, India. email: \njumain.jalil@gmail.com; mubarak.yaseen@gmail.com",
+      "bbox": {
+        "x0": 155.8137969970703,
+        "y0": 648.4107666015625,
+        "x1": 555.9589233398438,
+        "y1": 739.0391845703125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "OPEN",
+      "bbox": {
+        "x0": 93.56829833984375,
+        "y0": 130.52537536621094,
+        "x1": 140.87229919433594,
+        "y1": 151.96337890625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "Scientific Reports |        (2025) 15:19304 \n1\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 1,
+      "text": "www.nature.com/scientificreports",
+      "bbox": {
+        "x0": 390.56890869140625,
+        "y0": 12.369770050048828,
+        "x1": 546.7947998046875,
+        "y1": 24.279769897460938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "properties, their production involves complex and energy-intensive processes, leading to higher environmental \nand economic costs. In contrast, natural zeolites present a promising solution, as they are abundant, readily \navailable, and require minimal processing7. This research addresses the challenge of utilizing WCO as a valuable \nresource through the epoxidation of hybrid oleic acid. Choosing natural zeolite as a heterogeneous catalyst aims \nto leverage its catalytic potential while reducing the ecological footprint associated with synthetic alternatives8. \nThis study seeks to demonstrate that natural zeolites can provide an effective and sustainable pathway for the \nepoxidation process, ultimately contributing to waste valorization and the development of greener industrial \npractices.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.140869140625,
+        "x1": 556.2471923828125,
+        "y1": 130.28187561035156
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Epoxidized vegetable oils present an attractive, cost-effective, renewable option for various industrial uses, \nas they exhibit similar properties to traditional petroleum-based epoxy thermosets9. The widespread interest in \nepoxy resins stems from the versatility of the epoxy group, which can undergo numerous chemical reactions \nand contribute to desirable properties in the final products10. The epoxy group, known as the oxirane ring, is \nhighly reactive and readily undergoes ring-opening reactions. It can convert into polyols through alcoholysis in \nthe presence of alcohols or thiols or hydrolysis when acid catalysts are used, and it also forms polyols through \nhydrogenation11. The study focuses on optimizing the epoxidation process. Still, it does not explore its integration \ninto circular economy frameworks or assess the market competitiveness of the final product in terms of cost and \nvalue-added benefits. The Taguchi method is a statistical optimization approach that enhances process efficiency \nby systematically analyzing multiple factors with minimal experimental trials. Using an orthogonal array design, \nit identifies key parameters influencing the reaction while minimizing variability. This study applied the Taguchi \nmethod to optimize epoxidation conditions, maximizing oxirane yield and minimizing side reactions. Its \nsignificance lies in improving process reliability, reducing resource consumption, and enhancing overall reaction \nperformance12.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 128.140869140625,
+        "x1": 556.2427978515625,
+        "y1": 270.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Oleic acid, known for its high double-bond content, is widely used in epoxidation due to its efficient ability to \nform oxirane rings13. However, relying solely on oleic acid raises sustainability concerns, especially in large-scale \napplications, because of its high cost and limited availability. While it achieves a high oxirane content, exploring \nalternative or hybrid feedstocks is essential to improve the process’s economic viability and environmental \nsustainability. The use of WCO as alternative feedstock has been explored to promote sustainability; however, \nchallenges such as inconsistent feedstock composition, lower epoxidation efficiency, and undesired side reactions \nremain14. Additionally, most studies rely on strong acid catalysts, which contribute to equipment corrosion and \nrequire extensive purification steps15. A hybrid approach can overcome these limitations by combining oleic acid \nand WCO, enhancing process performance while promoting waste vaporization.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 268.1408996582031,
+        "x1": 556.258056640625,
+        "y1": 360.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "In contrast to traditional synthetic catalysts that involve complex and energy-intensive production, \nnatural zeolites are abundant, readily available, and environmentally friendly16. This research presents a novel \nmethod for the epoxidation of hybrid oleic acid and WCO using natural zeolite as a heterogeneous catalyst. \nCombining hybrid oleic acid with waste cooking oil facilitates the production of high-value epoxidized products \nwhile addressing environmental concerns related to waste management. Ultimately, the research emphasizes \nnatural zeolites as cost-effective and eco-friendly alternatives to conventional synthetic catalysts in industrial \napplications. Therefore, the aims of this research are (1) to optimise the process parameter of hybrid oleic acid \nand WCO with applied natural zeolite. and (2) to construct a kinetic model of epoxidation of hybrid oleic acid \nand WCO.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 358.1408996582031,
+        "x1": 556.2562255859375,
+        "y1": 450.2818908691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Methodology\nMaterials\nThe reagents employed in this study were Waste cooking palm oil from household waste, oleic acid (90%), \nhydrogen peroxide 50%, formic acid 94%, and natural zeolite (Clinoptilolite) as a catalyst purchased from \nCrystalize violet and QreC. Natural zeolite was used to promote the in situ formation of peracids and enhance \nthe epoxidation rate by providing active sites for hydrogen peroxide activation and formic acid.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 458.56988525390625,
+        "x1": 556.273193359375,
+        "y1": 522.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Experimental setup and procedure\nThe epoxidation procedure was performed in a fume hood to protect the experimenter from chemical exposure. \n50 g of waste cooking oil with 50 g oleic acid mixture were combined in a beaker. The mixture was then water-\nbathed on a hot plate until it reached the desired temperature of 50–80 °C by using a thermometer. Subsequently, \nthe mixture was stirred, and a constant solution of hydrogen peroxide, formic acid, and natural zeolite as a \ncatalyst was added. Natural zeolite was used as a catalyst to replace conventional organic acids, offering higher \nstability, reusability, and reduced environmental impact while enhancing epoxidation efficiency. Natural zeolite \nsourced from Bukit Merah, Malaysia, is a microporous aluminosilicate mineral used as a heterogeneous catalyst \nin the epoxidation process due to its high surface area (BET surface area: 18.9 m²/g). Unlike conventional acid \ncatalysts, natural zeolite is reusable, thermally stable, and environmentally friendly, making it a sustainable \nalternative. The mixture was maintained at a required temperature. The results of the titration of hydrobromic \nacid were recorded every 10-minute interval.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 529.5218505859375,
+        "x1": 556.2657470703125,
+        "y1": 652.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Experimental design\nThe various reaction conditions are summarized in Table 1 to assess the influence of different parameters on \nthe epoxidation of hybrid oleic acid. The process was carried out in multiple trials to examine the effect of these \nconditions on the epoxidation rate, as shown in Table 1.).",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 659.5218505859375,
+        "x1": 556.2779541015625,
+        "y1": 702.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Optimization using the Taguchi method\nOptimization of the Taguchi Method process was carried out. The optimum result is analysed and predicted \nusing the signal-to-noise ratios. The Taguchi method employs the signal-to-noise (S/N) ratio as a metric to",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 709.5218505859375,
+        "x1": 556.1948852539062,
+        "y1": 742.2818603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "Scientific Reports |        (2025) 15:19304 \n2\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 2,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "evaluate the effectiveness of a process. By leveraging the S/N ratio, one can assess the impact of different design \nfactors on process performance and pinpoint areas for enhancement17. This approach helps reduce variability \nand enhance reliability, ultimately leading to notable gains in process efficiency and quality18. Additionally, since \nthe Taguchi method follows a structured and systematic approach, it is relatively straightforward to implement \nand sustain, making it a highly appealing choice for process optimization. This approach optimizes reaction \nparameters with minimal experimental trials using orthogonal arrays19. All these variables were evaluated at \ndifferent levels, as shown in Table 2.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 523.514404296875,
+        "x1": 556.2747802734375,
+        "y1": 595.6553955078125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "In this experiment, three parameters were selected: temperature, agitation speed, and the ratio of formic \nacid to hybrid oil. High oxirane oxygen conversion and relative conversion to oxirane (RCO) are particularly \nsignificant.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 593.514404296875,
+        "x1": 556.2525634765625,
+        "y1": 625.6553955078125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "The orthogonal arrays used have three parameters at three levels. Crossing these, as shown in Table 3, enables \nthe investigation of factor diversity.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 623.514404296875,
+        "x1": 556.2127075195312,
+        "y1": 645.6553955078125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Fourier transform infrared spectroscopy\nInfrared spectroscopy is one of the most widely used techniques for chemical analysis and is readily available \nin many laboratories, with Fourier transform infrared spectroscopy (FT-IR)20. This method provides insights \ninto molecular vibrations and helps identify functional groups, making it an effective tool for determining \nchemical components, molecules, and molecular structures21. The resulting IR spectrum, which displays a \nseries of absorbance bands (either as absorbance or transmittance intensity versus frequency or wave number), \nreveals structural and bonding information within a molecule, as different wavelengths correspond to distinct \nfunctional groups.",
+      "bbox": {
+        "x0": 155.9053955078125,
+        "y0": 652.8953857421875,
+        "x1": 556.2606811523438,
+        "y1": 735.6553955078125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Experiment",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 276.2914123535156,
+        "x1": 193.6053009033203,
+        "y1": 285.9794006347656
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Parameters and their level",
+      "bbox": {
+        "x0": 200.69149780273438,
+        "y0": 257.2027282714844,
+        "x1": 276.9487609863281,
+        "y1": 266.8907165527344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Reaction temperature (oC)",
+      "bbox": {
+        "x0": 200.69149780273438,
+        "y0": 276.02679443359375,
+        "x1": 278.0230712890625,
+        "y1": 285.9794006347656
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Agitation speed\n(rpm)\nFormic acid to oleic acid molar ratio",
+      "bbox": {
+        "x0": 285.1095886230469,
+        "y0": 268.7914123535156,
+        "x1": 444.3320007324219,
+        "y1": 285.9794006347656
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "1\n1\n1\n1",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 288.23291015625,
+        "x1": 341.6863708496094,
+        "y1": 297.6759033203125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "2\n1\n2\n2",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 300.06829833984375,
+        "x1": 341.6863708496094,
+        "y1": 309.51129150390625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "3\n1\n3\n3",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 311.9036865234375,
+        "x1": 341.6863708496094,
+        "y1": 321.3466796875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "4\n1\n4\n4",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 323.7389831542969,
+        "x1": 341.6863708496094,
+        "y1": 333.1819763183594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "5\n2\n1\n2",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 335.57440185546875,
+        "x1": 341.6863708496094,
+        "y1": 345.01739501953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "6\n2\n2\n1",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 347.4097900390625,
+        "x1": 341.6863708496094,
+        "y1": 356.852783203125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "7\n2\n3\n4",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 359.2452087402344,
+        "x1": 341.6863708496094,
+        "y1": 368.6882019042969
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "8\n2\n4\n3",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 371.0805969238281,
+        "x1": 341.6863708496094,
+        "y1": 380.5235900878906
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "9\n3\n1\n3",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 382.9159851074219,
+        "x1": 341.6863708496094,
+        "y1": 392.3589782714844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "10\n3\n2\n4",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 394.75140380859375,
+        "x1": 341.6863708496094,
+        "y1": 404.19439697265625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "11\n3\n3\n1",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 406.5867919921875,
+        "x1": 341.6863708496094,
+        "y1": 416.02978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "12\n3\n4\n2",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 418.42218017578125,
+        "x1": 341.6863708496094,
+        "y1": 427.86517333984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "13\n4\n1\n4",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 430.25750732421875,
+        "x1": 341.6863708496094,
+        "y1": 439.70050048828125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "14\n4\n2\n3",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 442.0928955078125,
+        "x1": 341.6863708496094,
+        "y1": 451.535888671875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "15\n4\n3\n2",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 453.92828369140625,
+        "x1": 341.6863708496094,
+        "y1": 463.37127685546875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "16\n4\n4\n1",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 465.6502990722656,
+        "x1": 341.6863708496094,
+        "y1": 475.0932922363281
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Table 3.  Orthogonal array used to design experiment for the reaction parameter.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 484.62518310546875,
+        "x1": 446.60003662109375,
+        "y1": 497.0811767578125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Parameters",
+      "bbox": {
+        "x0": 159.04640197753906,
+        "y0": 159.92660522460938,
+        "x1": 192.22642517089844,
+        "y1": 169.61460876464844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Levels",
+      "bbox": {
+        "x0": 286.5625,
+        "y0": 148.33792114257812,
+        "x1": 304.66455078125,
+        "y1": 158.0259246826172
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "1\n2\n3\n4",
+      "bbox": {
+        "x0": 286.5625,
+        "y0": 159.92660522460938,
+        "x1": 341.5649108886719,
+        "y1": 169.61460876464844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "A\nReaction temperature (ºC)\n50\n60\n70\n80",
+      "bbox": {
+        "x0": 159.04730224609375,
+        "y0": 171.86807250976562,
+        "x1": 348.1458740234375,
+        "y1": 181.3110809326172
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "B\nAgitation speed (rpm)\n100\n200\n300\n400",
+      "bbox": {
+        "x0": 159.04739379882812,
+        "y0": 183.70352172851562,
+        "x1": 348.1458435058594,
+        "y1": 193.1465301513672
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "C\nMolar ratio of formic acid to hybrid oil\n0.5\n1\n1.5\n2",
+      "bbox": {
+        "x0": 159.04739379882812,
+        "y0": 195.42550659179688,
+        "x1": 348.1458740234375,
+        "y1": 204.86851501464844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Table 2.  Design of experiment, using three parameters and levels for the reaction optimization.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 214.400390625,
+        "x1": 498.3949890136719,
+        "y1": 226.8563995361328
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Reaction parameters\nRange\nUnits",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 51.061920166015625,
+        "x1": 282.57379150390625,
+        "y1": 60.74991989135742
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Reaction temperature\n50–80\nºC",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 63.00326919555664,
+        "x1": 273.62872314453125,
+        "y1": 72.4462661743164
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Speed\n100–400\nrpm",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 74.83871459960938,
+        "x1": 278.6197204589844,
+        "y1": 84.2817153930664
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Formic acid to hybrid oil\n0.5–2.0\n-",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 86.56069946289062,
+        "x1": 269.1277160644531,
+        "y1": 96.00370025634766
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Table 1.  Reaction parameters investigated for the overall reaction.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 105.53558349609375,
+        "x1": 394.0409240722656,
+        "y1": 117.99158477783203
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "Scientific Reports |        (2025) 15:19304 \n3\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 3,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Determination of oxirane content (OOC)\nThe titration method was used to determine the oxirane oxygen content (OOC)22. A number of procedures \nwere taken to identify a sample’s OOC. A sample size of 3 g was needed for accurate findings. This aided in \ndepolymerisation, which split bigger molecules into smaller ones. One drop of crystalize violet was used as an \nindicator. Following the completion of this reaction, the sample was titrated using hydrobromic acid. The OOC \nof the sample was determined by measuring the volume of bromide required for titration when the purple colour \nchanged into yellowish green23. The unsaturated fatty acids had been successfully transformed into epoxidised \nfatty acids, as evidenced by the oxirane ring in Eqs. 4–6.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.41548538208008,
+        "x1": 556.2509155273438,
+        "y1": 131.1754913330078
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "RCO = OOCexperimental",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 136.35659790039062,
+        "x1": 388.0053405761719,
+        "y1": 160.0794219970703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "OOCtheoretical\n× 100\b\n(1)",
+      "bbox": {
+        "x0": 319.77911376953125,
+        "y0": 141.13861083984375,
+        "x1": 556.21630859375,
+        "y1": 160.0794219970703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "OOCtheoretical =",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 166.42062377929688,
+        "x1": 299.0892639160156,
+        "y1": 186.6986846923828
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "{(X0",
+      "bbox": {
+        "x0": 301.6531066894531,
+        "y0": 157.75563049316406,
+        "x1": 325.5690612792969,
+        "y1": 173.62289428710938
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Ai\n)",
+      "bbox": {
+        "x0": 315.0801086425781,
+        "y0": 160.74464416503906,
+        "x1": 331.330078125,
+        "y1": 185.50289916992188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "/",
+      "bbox": {
+        "x0": 331.3330993652344,
+        "y0": 169.8099365234375,
+        "x1": 335.94183349609375,
+        "y1": 178.77633666992188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "[",
+      "bbox": {
+        "x0": 337.4761047363281,
+        "y0": 157.75563049316406,
+        "x1": 342.178466796875,
+        "y1": 167.71823120117188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "100+( X0",
+      "bbox": {
+        "x0": 342.18121337890625,
+        "y0": 160.31320190429688,
+        "x1": 381.720947265625,
+        "y1": 179.42190551757812
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "2Ai\n)(",
+      "bbox": {
+        "x0": 368.9281005859375,
+        "y0": 160.74464416503906,
+        "x1": 393.3238220214844,
+        "y1": 185.50289916992188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Ao)]}\n× Ao × 100\b\n(2)",
+      "bbox": {
+        "x0": 393.3310852050781,
+        "y0": 157.75587463378906,
+        "x1": 556.2162475585938,
+        "y1": 186.6986846923828
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "OOCexperimental = 1.6 × N × (V-B)",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 189.55252075195312,
+        "x1": 417.2203369140625,
+        "y1": 213.3479766845703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "W\n\b\n(3)",
+      "bbox": {
+        "x0": 400.6510925292969,
+        "y0": 194.1171875,
+        "x1": 556.2162475585938,
+        "y1": 213.3479766845703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Here, Ai is the molar mass of iodine, Ao is the molar mass of oxygen, Xo is the initial iodine value, N is the \nnormality of HBr, V is the volume of HBr solution used for titration, and W is the weight of the sample.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 219.71087646484375,
+        "x1": 556.2484741210938,
+        "y1": 241.8518829345703
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Kinetic modelling of the in situ epoxidation palm stearin\nThe kinetic data were modeled based on the following assumptions: (1) the epoxidation occurs as a single-phase \nprocess, eliminating the need for distribution constants between aqueous and oil phases; (2) phase volumes \nremain constant throughout the reaction; (3) all reactions are homogeneous; (4) heat transfer effects are \nnegligible; and (5) reactions occur away from the phase interface. It involves the in situ formation of performic \nacid (PA) (Eq. 4) and the formation of EOA (Eq. 5), with ring opening shown in Eq. 6.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 249.0918731689453,
+        "x1": 556.2615966796875,
+        "y1": 311.8518981933594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "FA + HP",
+      "bbox": {
+        "x0": 283.5021057128906,
+        "y0": 324.4248046875,
+        "x1": 320.8650817871094,
+        "y1": 337.42608642578125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "k11\n−−−→\n←\nk12",
+      "bbox": {
+        "x0": 332.0050964355469,
+        "y0": 318.7701110839844,
+        "x1": 352.0970458984375,
+        "y1": 345.9147033691406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "PA + Water\b\n(4)",
+      "bbox": {
+        "x0": 363.23809814453125,
+        "y0": 324.4248046875,
+        "x1": 554.172119140625,
+        "y1": 337.986083984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "PA + OA k2\n−−→EOA + FA\b\n(5)",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 349.4591064453125,
+        "x1": 554.1771240234375,
+        "y1": 373.71502685546875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "EOA + Water k3\n−−→Ring −opening\b\n(6)",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 369.2082824707031,
+        "x1": 554.1771240234375,
+        "y1": 393.4643249511719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Where FA, HP, OA, and EOA are formic acid, hydrogen peroxide, hybrid oleic acid, and epoxidized hybrid oleic \nacid. Kinetic modeling involves two main steps: (1) numerically solving the rate equations and (2) calculating \nthe error between simulated and experimental data. The MATLAB ode45 solver, which applies the fourth-order \nRunge–Kutta method, was used to solve the system of rate equations. The rate equations were modelled, resulting \nin simultaneous differential Eqs. 7–13.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 394.6773986816406,
+        "x1": 556.2220458984375,
+        "y1": 446.8183898925781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [FA]",
+      "bbox": {
+        "x0": 230.56179809570312,
+        "y0": 450.790283203125,
+        "x1": 254.9503936767578,
+        "y1": 463.79156494140625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= −k11 [FA] [HP] + k12 [PA] [Water] + k2 [PA] [OA]\b\n(7)",
+      "bbox": {
+        "x0": 238.70579528808594,
+        "y0": 456.6683044433594,
+        "x1": 554.1739501953125,
+        "y1": 475.3722229003906
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [HP]",
+      "bbox": {
+        "x0": 262.1518859863281,
+        "y0": 477.4396057128906,
+        "x1": 286.7915344238281,
+        "y1": 490.4408874511719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= −k11 [FA] [HP] + k12 [PA] [Water]\b\n(8)",
+      "bbox": {
+        "x0": 270.4237976074219,
+        "y0": 483.3175964355469,
+        "x1": 554.1738891601562,
+        "y1": 502.0215148925781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [PA]",
+      "bbox": {
+        "x0": 231.591796875,
+        "y0": 504.0887756347656,
+        "x1": 256.2301330566406,
+        "y1": 517.090087890625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= +k11 [FA] [HP] −k12 [PA] [Water] −k2 [PA] [OA]\b\n(9)",
+      "bbox": {
+        "x0": 240.88780212402344,
+        "y0": 509.9668884277344,
+        "x1": 554.169921875,
+        "y1": 528.6707763671875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [Water]",
+      "bbox": {
+        "x0": 216.27679443359375,
+        "y0": 530.7382202148438,
+        "x1": 253.1107635498047,
+        "y1": 543.739501953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= +k11 [FA] [HP] −k12 [PA] [Water] −k3 [EOA] [Water]\b\n(10)",
+      "bbox": {
+        "x0": 230.63980102539062,
+        "y0": 536.6162109375,
+        "x1": 554.1759033203125,
+        "y1": 555.320068359375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [OA]",
+      "bbox": {
+        "x0": 300.8468933105469,
+        "y0": 557.3875122070312,
+        "x1": 326.39215087890625,
+        "y1": 570.3887939453125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= −k2 [PA] [OA]\b\n(11)",
+      "bbox": {
+        "x0": 309.56781005859375,
+        "y0": 563.2655029296875,
+        "x1": 554.169921875,
+        "y1": 581.9693603515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [EOA]",
+      "bbox": {
+        "x0": 258.0617980957031,
+        "y0": 584.0367431640625,
+        "x1": 289.8642578125,
+        "y1": 597.0380249023438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= +k2 [PA] [OA] −k3 [EOA] [Water]\b\n(12)",
+      "bbox": {
+        "x0": 269.91680908203125,
+        "y0": 589.9148559570312,
+        "x1": 554.177978515625,
+        "y1": 608.6187133789062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "d [Ring opening]",
+      "bbox": {
+        "x0": 272.3619079589844,
+        "y0": 610.68603515625,
+        "x1": 336.1650085449219,
+        "y1": 623.6873168945312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "dt\n= +k3 [EOA] [Water]\b\n(13)",
+      "bbox": {
+        "x0": 300.21490478515625,
+        "y0": 616.5640258789062,
+        "x1": 554.1698608398438,
+        "y1": 635.0007934570312
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "The experimental procedure involves feedstock preparation (WCO and oleic acid), catalyst addition (natural \nzeolite), and in situ peracid formation (hydrogen peroxide and formic acid). The epoxidation reaction is \nconducted under controlled conditions, followed by kinetic mode, as shown in Fig. 1.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 642.5610961914062,
+        "x1": 556.2173461914062,
+        "y1": 674.7020874023438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Result and discussion\nFatty acid composition\nThe composition of fatty acids plays a vital role in the epoxidation process, as the reaction occurs specifically at \nthe double bonds found in unsaturated fatty acids. Table 4 highlights the fatty acid composition of pure oleic \nacid, waste cooking oil (WCO), and their hybrid blend analyzed using Gas Chromatography-Flame Ionization",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 682.9901123046875,
+        "x1": 556.2424926757812,
+        "y1": 736.7020874023438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "Scientific Reports |        (2025) 15:19304 \n4\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 4,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Detection (GC-FID). Pure oleic acid, comprising 85% unsaturated fatty acids, demonstrates the greatest \npotential for epoxidation due to its high double-bond content. On the other hand, WCO has a lower percentage \nof unsaturated fatty acids (51%), which limits its reactivity. The hybrid mixture, containing 62% unsaturated \nfatty acids, represents a balanced approach, combining the reactivity of oleic acid with the sustainability benefits \nof WCO. This blend optimizes feedstock utilization while maintaining sufficient double-bond availability for \neffective epoxidation.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 441.5111083984375,
+        "x1": 556.2506713867188,
+        "y1": 503.652099609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Taguchi analysis\nThe Taguchi method was applied to predict grinding surface roughness by organizing data through orthogonal \nexperiments, as shown in Table 5. It treats error factors as sources of interference that cause fluctuations in \nprediction outcomes and identifies the primary and secondary factors influencing surface roughness using S/N \nratio analysis and ANOVA. The sequence of experiments, based on a combination of parameters and levels, is \nstructured using an orthogonal array, which defines the number of trials needed to ensure that each factor’s \nlevels are equally tested. Taguchi introduced an orthogonal array to assess the influence of individual process \nparameters. L16 array, consisting of 16 trials, tests four levels across up to five experimental factors. Using \nthis specific Taguchi orthogonal array, only 16 runs are necessary to optimize four levels across four factors, \nsignificantly reducing the number of experimental trials required for optimization, as shown in Table.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 510.8921203613281,
+        "x1": 556.23193359375,
+        "y1": 613.652099609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Main effect plot for signal to noise ratios\nFigure 2 shows the ideal parameters for synthesizing waste cooking oil-oleic acid: a reaction temperature of 50 \n°C for optimal epoxidation yield, maintaining temperatures below 100 °C to prevent explosions from hydrogen \nperoxide, a speed of 100 rpm to avoid overmixing, and a 1:1 molar ratio of formic acid to oil for maximum \noxirane conversion. The primary effect plot illustrates the impact of each component on performance based on \nsignal-to-noise (SN) ratios24. It rapidly evaluates each component’s impact by displaying the average SN ratio at \nvarious levels for each factor.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 620.89208984375,
+        "x1": 556.2579345703125,
+        "y1": 693.652099609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "The Taguchi method is a novel optimization technique that uses the design of experiments to find ideal \nparameter sets. It efficiently arranges variable parameters at different levels through orthogonal arrays, minimizing \nthe number of experiments required. Throughout the procedure, the signal-to-noise ratio (S/N) is assessed for \neach parameter level; the best level is indicated by the maximum S/N value, as shown in Table 6. The analysis \nindicates that temperature significantly affects the epoxidation process, followed by stirring speed, while the",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 691.5111083984375,
+        "x1": 556.2579956054688,
+        "y1": 743.652099609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Type of oil\nUnsaturated fatty acid (%)\nSaturated fatty acid (%)",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 348.148193359375,
+        "x1": 389.2644958496094,
+        "y1": 357.836181640625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Pure oleic acid\n85\n15",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 360.0896911621094,
+        "x1": 327.4498596191406,
+        "y1": 369.5326843261719
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "WCO\n51\n49",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 371.92510986328125,
+        "x1": 327.4498596191406,
+        "y1": 381.36810302734375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Hybrid oleic acid + WCO\n62\n38",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 383.6470031738281,
+        "x1": 327.4498596191406,
+        "y1": 393.0899963378906
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Table 4.  Fatty acid composition of hybrid oleic acid and WCO.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 402.62200927734375,
+        "x1": 382.69366455078125,
+        "y1": 415.0780029296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Fig. 1.  Flowchart of overall methodologies.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 305.34600830078125,
+        "x1": 312.31451416015625,
+        "y1": 317.802001953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "Scientific Reports |        (2025) 15:19304 \n5\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 5,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Level\nTemperature\nSpeed\nMolar ratio",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 589.4441528320312,
+        "x1": 284.1921081542969,
+        "y1": 599.1322021484375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "1\n29.81\n28.04\n27.16",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 601.3857421875,
+        "x1": 265.8530578613281,
+        "y1": 610.8287353515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "2\n26.05\n26.05\n26.94",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 613.2211303710938,
+        "x1": 265.8530578613281,
+        "y1": 622.6641235351562
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "3\n25.17\n26.05\n26.05",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 625.0565185546875,
+        "x1": 265.8530578613281,
+        "y1": 634.49951171875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "4\n25.17\n26.05\n26.05",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 636.8919067382812,
+        "x1": 265.8530578613281,
+        "y1": 646.3348999023438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Delta\n4.63\n1.99\n1.11",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 648.727294921875,
+        "x1": 262.4930725097656,
+        "y1": 658.1702880859375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Rank\n1\n2\n3",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 660.4493408203125,
+        "x1": 254.17709350585938,
+        "y1": 669.892333984375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Table 6.  Response for signal-to-noise ratios.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 679.424072265625,
+        "x1": 315.877685546875,
+        "y1": 691.8800659179688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Fig. 2.  Main effects plot for SN ratios.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 546.6420288085938,
+        "x1": 292.7394714355469,
+        "y1": 559.0980224609375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Temperature (°C)\nSpeed (rpm)\nFormic acid (g)\nRCO",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 51.061798095703125,
+        "x1": 327.3039245605469,
+        "y1": 60.74979782104492
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "50\n100\n16\n45.35",
+      "bbox": {
+        "x0": 159.0471954345703,
+        "y0": 63.00326919555664,
+        "x1": 327.6618347167969,
+        "y1": 72.4462661743164
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "50\n200\n8\n27.21",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 74.83871459960938,
+        "x1": 327.6618347167969,
+        "y1": 84.2817153930664
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "50\n300\n5.3\n27.21",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 86.67398071289062,
+        "x1": 327.6618347167969,
+        "y1": 96.11698150634766
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "50\n400\n4\n27.21",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 98.50936889648438,
+        "x1": 327.6618347167969,
+        "y1": 107.9523696899414
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "60\n100\n16\n27.21",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 110.34481811523438,
+        "x1": 327.6618347167969,
+        "y1": 119.7878189086914
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "60\n200\n8\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 122.18020629882812,
+        "x1": 327.6618347167969,
+        "y1": 131.6232147216797
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "60\n300\n5.3\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 134.01559448242188,
+        "x1": 327.6618347167969,
+        "y1": 143.45860290527344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "60\n400\n4\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 145.85098266601562,
+        "x1": 327.6618347167969,
+        "y1": 155.2939910888672
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "70\n100\n16\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 157.68637084960938,
+        "x1": 327.6618347167969,
+        "y1": 167.12937927246094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "70\n200\n8\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 169.52169799804688,
+        "x1": 327.6618347167969,
+        "y1": 178.96470642089844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "70\n300\n5.3\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 181.35720825195312,
+        "x1": 327.6618347167969,
+        "y1": 190.8002166748047
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "70\n400\n4\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 193.19247436523438,
+        "x1": 327.6618347167969,
+        "y1": 202.63548278808594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "80\n100\n16\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 205.02792358398438,
+        "x1": 327.6618347167969,
+        "y1": 214.47093200683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "80\n200\n8\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 216.86331176757812,
+        "x1": 327.6618347167969,
+        "y1": 226.3063201904297
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "80\n300\n5.3\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 228.69857788085938,
+        "x1": 327.6618347167969,
+        "y1": 238.14158630371094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "80\n400\n4\n18.14",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 240.42062377929688,
+        "x1": 327.6618347167969,
+        "y1": 249.86363220214844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Table 5.  Parameters value of epoxidation and RCO.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 259.39556884765625,
+        "x1": 342.1576843261719,
+        "y1": 271.8515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "Scientific Reports |        (2025) 15:19304 \n6\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 6,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "molar ratio has the least impact. Temperature significantly impacts epoxidation by accelerating reaction kinetics \nand peracid formation, while excessive heat may promote side reactions. Stirring speed enhances mass transfer, \nensuring efficient reactant mixing, catalyst interaction, and higher epoxide yield. In contrast, the molar ratio has \nminimal effect, as excess reactants beyond an optimal level do not significantly improve conversion. Optimizing \nthese parameters can enhance the efficiency of the epoxidation of hybrid oleic acid and waste cooking oil.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 338.976806640625,
+        "x1": 556.2581787109375,
+        "y1": 391.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "One way analysis of variance (ANOVA)\nOne-way ANOVA is a method for comparing averages across different groups or conditions25. In the context \nof RCO, one-way ANOVA determines whether variables such as temperature, agitation speed, and molar ratio \nsignificantly influence RCO. To do this, several experiment variations are made by varying the temperature, \nthe agitation speed, and the molar ratio. The one-way ANOVA results are customarily presented as F-statistics \ncoupled with a p-value where the p-value expresses the probability of the testing status. High p-values indicate \nthat factors under consideration (temperature, agitation speed, and molar ratio) cause less or no changes to \nthe disparities in RCO. Suppose the p-value obtained is low compared to the a priori-determined level, usually \nchosen at a 5% level. In that case, the differences are significant, so RCO is most probably affected by these \nfactors, and the differences likely did not occur by chance.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 398.3578186035156,
+        "x1": 556.2843627929688,
+        "y1": 501.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Following one-way ANOVA also provides guidance on whether temperature, agitation speed, and molar ratio \nbeliefs that adjustments in these variables will improve RCO cut-off and what should be the optimal conditions. \nIn the present study, the null hypothesis postulates that the different RCO mean values taken at different time \npoints are assumed to be equal.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 498.976806640625,
+        "x1": 556.251708984375,
+        "y1": 541.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Table 7 illustrates the interpretation of the data with a p-value of 0.007 and temperature values of 50, 60, 70, \nand 80. The significance level (α) set at 0.05 possesses adequate evidence to reject the null hypothesis, as the \np-value (0.007) is less than the significance level (α = 0.05). This indicates that the data may be used to deduce \nthat the mean RCOs at the various temperature points differ significantly. Therefore, data variability or random \nchance cannot account for the observed changes in RCO at 50, 60, 70, and 80 °C. According to this investigation, \nthere is a lot of evidence that suggests temperature affects RCO.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 538.976806640625,
+        "x1": 556.250244140625,
+        "y1": 601.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "With speeds of 100, 200, 300, and 400, the analysis yielded a p-value of 0.508, indicating insufficient evidence \nto reject the null hypothesis. This shows that the observed differences in RCO at different speeds could be caused \nby random chance or intrinsic data variability. Table 8 shows that the speed did not have a statistically significant \neffect on RCO within the confines of this study.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 598.976806640625,
+        "x1": 556.258056640625,
+        "y1": 641.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "A computed p-value of 0.827 was obtained from the analysis using molar ratios of 0.5, 1.0, 1.5, and 2.0. There \nwas not enough data to reject the null hypothesis because the obtained p-value was higher than the significance \nlevel. This implies that data variability or random chance may account for changes in RCO at different molar \nratios. The results indicate that the molar ratio did not significantly impact RCO in this investigation, as shown \nin Table 9.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 638.976806640625,
+        "x1": 556.2666625976562,
+        "y1": 691.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Epoxidation of hybrid oleic acid and waste cooking oil\nFigure 3, depicting the relative conversion to oxirane (%) over time during the epoxidation of hybrid oleic acid \nand waste cooking oil, provides critical insights into the reaction kinetics of this process. The data demonstrate \na progressive increase in conversion, reaching a maximum of approximately 50% at around 40 min, which",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 698.3577880859375,
+        "x1": 556.2308349609375,
+        "y1": 741.1177978515625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Source\nDF\nAdj SS\nAdj MS\nF-Value\nP-Value",
+      "bbox": {
+        "x0": 159.04620361328125,
+        "y0": 245.55792236328125,
+        "x1": 325.9914855957031,
+        "y1": 255.3019256591797
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Temperature\n3\n56.58\n18.86\n0.30\n0.827",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 257.5553894042969,
+        "x1": 318.0087585449219,
+        "y1": 266.9983825683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Error\n12\n761.20\n63.43",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 269.39080810546875,
+        "x1": 259.3299865722656,
+        "y1": 278.83380126953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Total\n15\n817.8",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 281.11279296875,
+        "x1": 233.08448791503906,
+        "y1": 290.5557861328125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Table 9.  ANOVA table for RCO versus reaction of formic acid.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 300.08770751953125,
+        "x1": 382.60357666015625,
+        "y1": 312.543701171875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Source\nDF\nAdj SS\nAdj MS\nF-value\nP-value",
+      "bbox": {
+        "x0": 159.04620361328125,
+        "y0": 148.28192138671875,
+        "x1": 323.8927917480469,
+        "y1": 158.0259246826172
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Temperature\n3\n138.9\n46.29\n0.82\n0.508",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 160.27926635742188,
+        "x1": 316.9586486816406,
+        "y1": 169.72227478027344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Error\n12\n678.9\n56.58",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 172.11471557617188,
+        "x1": 259.3299865722656,
+        "y1": 181.55772399902344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Total\n15\n817.8",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 183.83670043945312,
+        "x1": 233.08448791503906,
+        "y1": 193.2797088623047
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Table 8.  ANOVA table for RCO versus reaction speed.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 202.81158447265625,
+        "x1": 352.9486999511719,
+        "y1": 215.26759338378906
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Source\nDF\nAdj SS\nAdj MS\nF-value\nP-value",
+      "bbox": {
+        "x0": 159.04620361328125,
+        "y0": 51.00592041015625,
+        "x1": 323.8927917480469,
+        "y1": 60.74991989135742
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Temperature\n3\n509.2\n169.73\n6.60\n0.007",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 63.00326919555664,
+        "x1": 316.9586486816406,
+        "y1": 72.4462661743164
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Error\n12\n308.6\n25.72",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 74.83871459960938,
+        "x1": 259.3299865722656,
+        "y1": 84.2817153930664
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Total\n15\n817.8",
+      "bbox": {
+        "x0": 159.04710388183594,
+        "y0": 86.56069946289062,
+        "x1": 233.08448791503906,
+        "y1": 96.00370025634766
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Table 7.  ANOVA table for RCO versus reaction temperature.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 105.53558349609375,
+        "x1": 376.3396301269531,
+        "y1": 117.99158477783203
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "Scientific Reports |        (2025) 15:19304 \n7\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 7,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "indicates effective interaction dynamics between the hybrid oleic acid, WCO, and the oxidizing agent employed. \nThis peak conversion suggests that the epoxidation conditions are optimized within this timeframe, facilitating \nthe transformation of a significant proportion of unsaturated fatty acid bonds into epoxide groups, thereby \nenhancing the potential for generating high-value products26. Previous studies indicate that catalyst loading \nand hydrogen peroxide concentration have minimal effect on the maximum achievable RCO but significantly \ninfluence the time required to reach it1,16. Higher peroxide levels and catalyst loadings accelerate the epoxidation \nrate, enabling faster attainment of peak oxirane content, though the ultimate RCO remains essentially unchanged.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 425.7594909667969,
+        "x1": 556.2567749023438,
+        "y1": 497.9004821777344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Based on previous research findings, the impact of catalyst type and hydrogen peroxide amount was not \nexplicitly analyzed as these parameters were kept constant27. However, the subsequent decline in conversion \nafter 50 min may indicate that the reaction is approaching equilibrium, or it could be attributed to side reactions, \nproduct degradation, or depletion of reactants. The reagent concentration and amounts significantly influenced \nthe formation of side products in the epoxidation process. Excess peracid led to the hydrolysis of oxirane rings, \nresulting in diols as a major byproduct. Additionally, over-oxidation at high oxidantThe error bars presented in \nthe graph reflect the variability of the data, with relatively small bars indicating a high degree of reliability and \nreproducibility in the experimental results. This study underscores the potential of utilizing waste cooking oil \nas a valuable resource for producing epoxidized chemicals, promoting sustainable chemical industry practices.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 495.7594909667969,
+        "x1": 556.269775390625,
+        "y1": 587.9005126953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Numerical kinetic modelling of epoxidation hybrid oil\nKinetic data provide a critical foundation for process scale-up, offering predictive insight essential for industrial \napplications where both high reaction efficiency and long-term product stability are key requirements28. Table 10 \nprovides the estimated reaction rate constants derived from the kinetic modeling of the epoxidation process. The \nparameters k11 and k12 correspond to the formation of peracid and the subsequent epoxidation of unsaturated \nbonds, with their relatively large values (13.45 and 14.08 mol/L·min) indicating rapid reaction progress under the \nexperimental conditions. Conversely, the smaller constants k2​ and k3​ (0.023 and 0.025 mol/L·min) reflect slower \nsecondary processes, likely involving oxirane ring-opening and peroxide breakdown. These slower reactions are \nmore noticeable during extended reaction periods and contribute to the reduction in oxirane content over time. \nThe correlation coefficient of 0.90 suggests that the model provides a good fit to the experimental data, capturing \nthe main kinetic behavior effectively, although further refinement may improve accuracy for side reactions and \ncatalyst-related effects.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 595.1405029296875,
+        "x1": 556.2731323242188,
+        "y1": 717.9005126953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "The correlation coefficient was 0.90, showing a reasonable agreement between simulation and experimental \ndata, as shown in Fig.  4. The mismatch between the kinetic model and experimental data, particularly at",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 715.759521484375,
+        "x1": 556.233154296875,
+        "y1": 737.9005126953125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Reaction ate constant\nValue (mol/L⋅min)",
+      "bbox": {
+        "x0": 159.04629516601562,
+        "y0": 320.56109619140625,
+        "x1": 282.9757080078125,
+        "y1": 330.24908447265625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "k11\n13.45",
+      "bbox": {
+        "x0": 160.8612060546875,
+        "y0": 332.5025939941406,
+        "x1": 243.74209594726562,
+        "y1": 342.9102783203125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "k12\n14.08",
+      "bbox": {
+        "x0": 160.8612060546875,
+        "y0": 344.3379821777344,
+        "x1": 243.74209594726562,
+        "y1": 354.7456970214844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "k2\n0.023",
+      "bbox": {
+        "x0": 160.8612060546875,
+        "y0": 356.17340087890625,
+        "x1": 243.74209594726562,
+        "y1": 366.5810852050781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "k3\n0.025",
+      "bbox": {
+        "x0": 160.8612060546875,
+        "y0": 367.8953857421875,
+        "x1": 243.74209594726562,
+        "y1": 378.3030700683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Table 10.  Reaction rate constants estimated from Simulations. Correlation coefficient, r= 0.90.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 386.87030029296875,
+        "x1": 495.92083740234375,
+        "y1": 399.3262939453125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Fig. 3.  The epoxidation of hybrid oleic acid and waste cooking oil.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 277.6258850097656,
+        "x1": 394.23968505859375,
+        "y1": 290.0818786621094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "Scientific Reports |        (2025) 15:19304 \n8\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 8,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "extended reaction times, is attributed to parasitic effects and non-ideal behaviors not fully captured by the \nmodel. Although the model assumes a homogeneous single-phase system, localized heterogeneities likely exist \ndue to partial immiscibility between hydrogen peroxide and the oil phase, leading to concentration gradients \nand deviations in reaction rates. Additionally, side reactions such as hydrolysis and alcoholysis of epoxide rings \nand peroxide decomposition become significant over time, reducing oxirane content and increasing hydroxyl \nvalues beyond model predictions. Although the model does not account for catalyst deactivation, prolonged \nreaction times could lead to gradual fouling of the zeolite’s active sites due to adsorption of organic by-products, \nstructural changes, or leaching of minor elements. This deactivation would reduce the effective catalytic activity \nover time, causing slower-than-predicted epoxidation rates.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 315.0751037597656,
+        "x1": 556.2572021484375,
+        "y1": 407.2160949707031
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "In contrast, the experimental process cannot account for any vaporized gases. Therefore, the epoxidation \nand oxirane cleavage times are expected to differ between simulation and experiment. It is not possible to match \nthe maximum oxirane content from the simulation with the experimental results, as the simulation assumes a \none-way reaction.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 405.0751037597656,
+        "x1": 556.248291015625,
+        "y1": 447.2160949707031
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Conclusion\nThis research successfully demonstrates the feasibility of using the in situ peracid method to produce epoxidized \nhybrid oleic acid and waste cooking oil (WCO), offering a novel and sustainable approach to WCO vaporization. \nThis study introduces an environmentally friendly process that can convert waste into valuable epoxidised \nproducts by employing hybrid raw materials oleic acid and WCO and utilizing natural zeolite as a catalyst. The \noptimization of reaction parameters using the Taguchi method revealed that a temperature of 50 °C, stirring at \n100 rpm, and a 1:1 molar ratio with formic acid are the ideal conditions for synthesizing epoxidized oleic acid \nfrom WCO. The highest epoxidized hybrid oleic acid and WCO yield (50%) was obtained under these optimized \nreaction conditions. ANOVA analysis confirmed that the temperature was the most influential factor in the \nepoxidation process. Finally, the process model was developed using the Runge-Kutta 4 th-order numerical \nintegration method to determine the kinetic model. The Genetic Algorithm was applied to identify the model \nthat best fits the experimental data. These findings provide valuable insights into reaction kinetics, which are \ncrucial for scaling up the process for industrial applications. Overall, this work contributes to sustainable waste \nmanagement by transforming WCO into a high-value product while minimizing environmental impact.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 455.50408935546875,
+        "x1": 556.2683715820312,
+        "y1": 599.216064453125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Data availability\nThe data that support the findings of this study are available from the corresponding author upon reasonable \nrequest.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 607.5040893554688,
+        "x1": 556.259765625,
+        "y1": 641.216064453125
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Received: 10 February 2025; Accepted: 29 May 2025",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 650.1360473632812,
+        "x1": 338.38006591796875,
+        "y1": 661.5855712890625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "References\n\t 1.\t Mohamed, N. et al. Epoxidation of sunflower oil via in situ generated hybrid peracids mechanism. Int. J. Chem. React. Eng. 1–5.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 682.4883422851562,
+        "x1": 555.873046875,
+        "y1": 704.0604248046875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "https://doi.org/10.1515/ijcre-2024-0184 (2025).\n\t 2.\t Norhaizan, M. E. et al. Palm oil: features and applications. Lipid Technol. 25, 39–42. https://doi.org/10.1002/lite.201300254 (2013).\n\t 3.\t Nor, N. M., Derawi, D. & Salimon, J. Chemical modification of epoxidized palm oil for biolubricant application. Malaysian J. Anal.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 702.3428344726562,
+        "x1": 555.8888549804688,
+        "y1": 729.2604370117188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Sci. 21, 1423–1431. https://doi.org/10.17576/mjas-2017-2106-25 (2017).",
+      "bbox": {
+        "x0": 168.6614990234375,
+        "y0": 727.2803344726562,
+        "x1": 383.4511413574219,
+        "y1": 737.6603393554688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Fig. 4.  Comparison of the oxirane content between simulation and experiment.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 276.1860046386719,
+        "x1": 442.2538757324219,
+        "y1": 288.6419982910156
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "Scientific Reports |        (2025) 15:19304 \n9\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1762084960938,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 9,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "4.\t Chen, J. et al. Highly efficient epoxidation of vegetable oils catalyzed by a manganese complex with hydrogen peroxide and acetic",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 48.53391647338867,
+        "x1": 555.8817749023438,
+        "y1": 58.65141677856445
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "acid. Green. Chem. 21, 2436–2447. https://doi.org/10.1039/c8gc03857k (2019).\n\t 5.\t Wai, P. T. et al. Catalytic developments in the epoxidation of vegetable oils and the analysis methods of epoxidized products. RSC",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 56.67137908935547,
+        "x1": 555.8909301757812,
+        "y1": 75.45140075683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Adv. 9, 38119–38136. https://doi.org/10.1039/c9ra05943a (2019).\n\t 6.\t Hasmaruddin, N. S. & Tahir, M. Synthesis of waste cooking Oil-Based polyol via One-Pot epoxidation and hydroxylation reaction.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 73.47142791748047,
+        "x1": 555.8907470703125,
+        "y1": 92.25138854980469
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Int. J. Recent Technol. Eng. 8, 382–385 (2019).\n\t 7.\t Saurabh, T., Patnaik, M. & Bhagst, S. L. Renge, epoxidation of vegetable oils: a review. Int. J. Adv. Eng. Technol. E. 2, 459–501 (2011).\n\t 8.\t Turco, R. et al. Selective epoxidation of soybean oil in the presence of H-Y zeolite selective epoxidation of soybean oil in the",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 90.27141571044922,
+        "x1": 555.882568359375,
+        "y1": 117.45140075683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "presence of H-Y zeolite, (2017). https://doi.org/10.1021/acs.iecr.7b01437\n\t 9.\t Awang, R., Basri, M., Ahmad, S. & Salleh, A. B. Enzymatic esterification of dihydroxystearic acid, JAOCS. J. Am. Oil Chem. Soc. 77,",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 115.73392486572266,
+        "x1": 555.8758544921875,
+        "y1": 134.2513885498047
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "609–612. https://doi.org/10.1007/s11746-000-0098-1 (2000).\n\t10.\t Kamairudin, N., Hoong, S. S., Abdullah, L. C., Ariffin, H. & Biak, D. R. A. Optimisation of epoxide ring-opening reaction for the",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 132.53392028808594,
+        "x1": 555.855224609375,
+        "y1": 151.05137634277344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "synthesis of bio-polyol from palm oil derivative using response surface methodology. Molecules 26 ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​3​3​9​0​/​m​o​l​e​c​\nu​l​e​s​2​6​0​3​0​6​4​8​ (2021).\n\t11.\t Janković, M. R., Govedarica, O. M. & Sinadinović-Fišer, S. V. The epoxidation of linseed oil with in situ formed peracetic acid: A",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 149.0714111328125,
+        "x1": 555.876220703125,
+        "y1": 176.2513885498047
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "model with included influence of the oil fatty acid composition. Ind. Crops Prod. 143. https://doi.org/10.1016/j.indcrop.2019.111881 \n(2020).\n\t12.\t Bagchi, T. P. & Fearn, T. TAGUCHI methods explained: practical steps to robust design. NIR News. 12 ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​1​1​5​/​1​.​8​",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 174.43641662597656,
+        "x1": 555.8758544921875,
+        "y1": 201.45140075683594
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "5​9​6​9​8​ (1993).\n\t13.\t Rahman, M. A., Mubarak, N. M., Azmi, I. S. & Jalil, M. J. Sustainable approach for catalytic green epoxidation of oleic acid with",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 199.7339324951172,
+        "x1": 555.9297485351562,
+        "y1": 218.2513885498047
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "applied ion exchange resin. Sci. Rep. 13, 1–8. https://doi.org/10.1038/s41598-023-42879-4 (2023).\n\t14.\t Sardon, H., Mecerreyes, D., Basterretxea, A., Avérous, L. & Jehanno, C. From lab to market: current strategies for the production",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 216.27142333984375,
+        "x1": 555.877685546875,
+        "y1": 235.05137634277344
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "of biobased polyols. ACS Sustain. Chem. Eng. https://doi.org/10.1021/acssuschemeng.1c02361 (2021).\n\t15.\t Silviana, S., Anggoro, D. D. & Kumoro, A. C. Waste cooking oil utilisation as Bio-plasticiser through epoxidation using inorganic",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 233.2364044189453,
+        "x1": 555.839599609375,
+        "y1": 251.85142517089844
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "acids as homogeneous catalysts. Chem. Eng. Trans. 56, 1861–1866. https://doi.org/10.3303/CET1756311 (2017).\n\t16.\t Kadir, M. Z. A., Azmi, I. S., Addli, M. A., Ahmad, M. A. & Jalil, M. J. In situ epoxidation of hybrid oleic acid derived from waste",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 249.87139892578125,
+        "x1": 555.8863525390625,
+        "y1": 268.65142822265625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "palm cooking oil and palm oil with applied ZSM-5 zeolite as catalyst. J. Polym. Environ. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​0​0​7​/​s​1​0​9​2​4​-​0​2​3​-​0​3​1​0​\n1​-​8​ (2024).\n\t17.\t Karanfil, G. Importance and applications of doe/optimization methods in PEM fuel cells: A review. Int. J. Energy Res. 44, 4–25.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 266.8363952636719,
+        "x1": 555.876953125,
+        "y1": 293.8514099121094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "https://doi.org/10.1002/er.4815 (2020).\n\t18.\t da Silva, T. A., Ramos, L. P., Zawadzki, S. F. & Barbosa, R. V. Application of taguchi design to produce polyols based on castor oil",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 292.1338806152344,
+        "x1": 555.8876953125,
+        "y1": 310.6513977050781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "derivatives with diethylene glycol. Mediterr. J. Chem. 4, 93–99. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​3​1​7​1​/​m​j​c​.​4​.​2​.​2​0​1​5​.​1​1​.​0​4​.​1​5​.​3​5​/​b​a​r​b​o​s​a (2015).\n\t19.\t Patyal, V. S., Modgil, S. & Maddulety, K. Application of taguchi method of experimental design for chemical process optimisation:",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 308.6714172363281,
+        "x1": 555.8956298828125,
+        "y1": 327.451416015625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "A case study, Asia-Pacific J. Manag Res. Innov. 9, 231–238. https://doi.org/10.1177/2319510X13519320 (2013).\n\t20.\t Neswati, N. & Nazir Combination of temperature and time in epoxidation for producing epoxidized palm oil as source of bio",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 325.4714050292969,
+        "x1": 555.8562622070312,
+        "y1": 344.25140380859375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "polyol, IOP conf. Ser. Earth Environ. Sci. 757, 012069. https://doi.org/10.1088/1755-1315/757/1/012069 (2021).\n\t21.\t Mudri, N. H. et al. Comparative study of aromatic and cycloaliphatic isocyanate effects on physico-chemical properties of bio-",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 342.2713928222656,
+        "x1": 554.1685180664062,
+        "y1": 361.0514221191406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "based polyurethane acrylate coatings. Polym. (Basel). 12, 1–17. https://doi.org/10.3390/polym12071494 (2020).\n\t22.\t Addli, M. A., Azmi, I. S. & Jalil, M. J. In situ epoxidation of Castor oil via synergistic Sulfate-Impregnated ZSM-5 as catalyst. J.",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 359.0714111328125,
+        "x1": 555.8908081054688,
+        "y1": 377.8514099121094
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Polym. Environ. https://doi.org/10.1007/s10924-023-03056-w (2023).\n\t23.\t Mohd Zin, N. et al. Effect of oxygen carrier and reaction temperature in enhancing the epoxy ring stability in the epoxidation of",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 376.036376953125,
+        "x1": 555.8573608398438,
+        "y1": 394.6513977050781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "palm kernel oil, IOP conf. Ser. Mater. Sci. Eng. 864 https://doi.org/10.1088/1757-899X/864/1/012024 (2020).\n\t24.\t Kamil, R. N. M., Yusup, S. & Rashid, U. Optimization of polyol ester production by transesterification of Jatropha-based methyl",
+      "bbox": {
+        "x0": 155.9055938720703,
+        "y0": 392.6714172363281,
+        "x1": 555.89306640625,
+        "y1": 411.451416015625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "ester with trimethylolpropane using taguchi design of experiment. Fuel 90, 2343–2345. https://doi.org/10.1016/j.fuel.2011.02.018 \n(2011).\n\t25.\t Rao, S. R. & Padmanabhan, G. Application of taguchi methods and ANOVA in optimization of process parameters for metal",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 409.4714050292969,
+        "x1": 555.9173583984375,
+        "y1": 436.6513977050781
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "removal rate in electrochemical machining of Al/5%SiC composites. Int. J. Eng. Res. 2(3), 192–197 (2012)\n\t26.\t Dominguez-Candela, I., Lerma-Canto, A., Cardona, S. C., Lora, J. & Fombuena, V. Physicochemical characterization of novel",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 434.6714172363281,
+        "x1": 555.854248046875,
+        "y1": 453.451416015625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "epoxidized vegetable oil from chia seed oil. Mater. (Basel). 15, 1–19. https://doi.org/10.3390/ma15093250 (2022).\n\t27.\t Azmi, I. S. et al. Synthesis of bio-polyol from epoxidized palm oleic acid by homogeneous catalyst. J. Elastomers Plast. 0, 1–13.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 451.4714050292969,
+        "x1": 555.873046875,
+        "y1": 470.25140380859375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "https://doi.org/10.1177/00952443221147029 (2022).\n\t28.\t Abdullah, B. M., Salih, N. & Salimon, J. Optimization of the chemoenzymatic mono-epoxidation of linoleic acid using D-optimal",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 468.53387451171875,
+        "x1": 555.9298706054688,
+        "y1": 487.0514221191406
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "design. J. Saudi Chem. Soc. 18, 276–287. https://doi.org/10.1016/j.jscs.2011.07.012 (2014).",
+      "bbox": {
+        "x0": 168.6614990234375,
+        "y0": 485.0714111328125,
+        "x1": 435.9874267578125,
+        "y1": 495.451416015625
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Acknowledgements\nThis work was supported by the Fundamental Research Grant Scheme, Ministry of Education Malaysia (Ref: \n600-RMC/FRGS 5/3 (022/2023) and Ref: FRGS/1/2023/TK09/UITM/03/2)).",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 504.2794189453125,
+        "x1": 556.2310180664062,
+        "y1": 537.9913940429688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Author contributions\nAuthor contribution: Azmi Roslan: Funding; Intan Suhada Azmi: Data curationAsiah Nusaibah Masri: Experi­\nmental work Siti Aisyah Binti Mustapha: Experimental workNabila Sofea: Experiment work Mohd Jumain Jalil: \nconceptualization and methodology: Review and editing manuscript, Nabisab Mujawar Mubarak and Ahmad \nHosseini-Bandegharaei.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 546.2794189453125,
+        "x1": 556.2487182617188,
+        "y1": 599.9913940429688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Declarations",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 608.2794189453125,
+        "x1": 215.7014923095703,
+        "y1": 621.3804321289062
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Competing interests\nThe authors declare no competing interests.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 630.2794189453125,
+        "x1": 312.1698303222656,
+        "y1": 653.9913940429688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Additional information\nCorrespondence and requests for materials should be addressed to M.J.J. or N.M.M.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 662.2794189453125,
+        "x1": 458.6703186035156,
+        "y1": 685.9913940429688
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Reprints and permissions information is available at www.nature.com/reprints.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 688.5811157226562,
+        "x1": 445.5758972167969,
+        "y1": 701.037109375
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Publisher’s note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and \ninstitutional affiliations.",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 703.626708984375,
+        "x1": 556.1767578125,
+        "y1": 726.0827026367188
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "Scientific Reports |        (2025) 15:19304 \n10\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 10,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Open Access   This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives \n4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in \nany medium or format, as long as you give appropriate credit to the original author(s) and the source, provide \na link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have \npermission under this licence to share adapted material derived from this article or parts of it. The images or \nother third party material in this article are included in the article’s Creative Commons licence, unless indicated \notherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence \nand your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to \nobtain permission directly from the copyright holder. To view a copy of this licence, visit ​h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​\nn​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/​.​",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 47.825870513916016,
+        "x1": 556.2488403320312,
+        "y1": 150.28187561035156
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "© The Author(s) 2025",
+      "bbox": {
+        "x0": 155.90550231933594,
+        "y0": 158.94091796875,
+        "x1": 236.54551696777344,
+        "y1": 171.08192443847656
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "Scientific Reports |        (2025) 15:19304 \n11\n| https://doi.org/10.1038/s41598-025-04803-w",
+      "bbox": {
+        "x0": 41.102298736572266,
+        "y0": 754.34765625,
+        "x1": 554.1793212890625,
+        "y1": 766.2576904296875
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    },
+    {
+      "page_number": 11,
+      "text": "www.nature.com/scientificreports/",
+      "bbox": {
+        "x0": 41.090999603271484,
+        "y0": 12.308612823486328,
+        "x1": 200.56703186035156,
+        "y1": 24.218612670898438
+      },
+      "block_type": "text",
+      "chapter_title": "",
+      "section_level": 0
+    }
+  ]
+}

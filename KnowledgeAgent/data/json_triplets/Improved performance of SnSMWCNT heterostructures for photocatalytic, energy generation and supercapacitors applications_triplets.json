@@ -1,0 +1,146 @@
+[
+  {
+    "subject": "SnS nanoparticles",
+    "predicate": "resulted in",
+    "object": "improved visible-light absorption",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_2"
+  },
+  {
+    "subject": "TiO2的高复合率",
+    "predicate": "限制",
+    "object": "其光效率和光响应活性",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_4"
+  },
+  {
+    "subject": "TiO2的宽能隙",
+    "predicate": "导致",
+    "object": "仅对紫外光敏感",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_4"
+  },
+  {
+    "subject": "TiO2的宽能隙仅对紫外光敏感",
+    "predicate": "因此需要",
+    "object": "新型可见光响应光催化剂",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_4"
+  },
+  {
+    "subject": "larger surface area accessible for ions to adsorb onto",
+    "predicate": "consequently offer",
+    "object": "improved energy storage",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_11"
+  },
+  {
+    "subject": "Multi-walled CNTs are excellent adsorbents with a high surface area",
+    "predicate": "creates",
+    "object": "more number of active sites for pollutant photocatalytic degradation",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_11"
+  },
+  {
+    "subject": "CNTs lack homogeneous dispersion",
+    "predicate": "affects",
+    "object": "the supercapacitor performance",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_12"
+  },
+  {
+    "subject": "SnS",
+    "predicate": "faces light harvesting problems due to",
+    "object": "its band alignment",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_12"
+  },
+  {
+    "subject": "The metal oxides or metal sulphides combined with carbon-based materials produced surface modifications",
+    "predicate": "resulted in",
+    "object": "increased conductivity and stability",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_12"
+  },
+  {
+    "subject": "SnS-MWCNT with excellent electronic, and structural properties",
+    "predicate": "would increase",
+    "object": "the electrical conductivity of the supercapacitors",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_12"
+  },
+  {
+    "subject": "improved charge separation and its effective charge transport",
+    "predicate": "would increase",
+    "object": "the light absorption in the DSSCs",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_12"
+  },
+  {
+    "subject": "photoexcited electrons on the MWCNT",
+    "predicate": "breakdown",
+    "object": "oxygen",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_14"
+  },
+  {
+    "subject": "holes of SnS in the VB",
+    "predicate": "react with",
+    "object": "water",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_14"
+  },
+  {
+    "subject": "holes of SnS in the VB",
+    "predicate": "produce",
+    "object": "hydroxyl ions",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_14"
+  },
+  {
+    "subject": "superoxide anions and hydroxyl ions",
+    "predicate": "break down",
+    "object": "organic pollutants such as dyes",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_14"
+  },
+  {
+    "subject": "redox reaction",
+    "predicate": "causes",
+    "object": "intercalation and deintercalation of electrolytic ions into the structure of SnS",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_15"
+  },
+  {
+    "subject": "MWCNT",
+    "predicate": "prevents",
+    "object": "SnS from agglomerating",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_15"
+  },
+  {
+    "subject": "pseudo-capacitance behaviour of SnS and the conductive property of the MWCNT",
+    "predicate": "enable",
+    "object": "improved charge storage",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_15"
+  },
+  {
+    "subject": "higher CNT concentration",
+    "predicate": "due to",
+    "object": "the availability of a vastly increased active surface area and nucleation sites presented for the SnS formation",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_28"
+  },
+  {
+    "subject": "降低扫描速度",
+    "predicate": "导致",
+    "object": "OH-离子嵌入增加",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_44"
+  },
+  {
+    "subject": "OH-离子嵌入增加",
+    "predicate": "解释",
+    "object": "较低扫描速度下获得的比电容较高",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_44"
+  },
+  {
+    "subject": "Imax",
+    "predicate": "乘以",
+    "object": "Vmax",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_60"
+  },
+  {
+    "subject": "SnS/MWCNT nanocomposites with DSSCs",
+    "predicate": "具有更高的效率",
+    "object": "DSSCs based on pristine SnS and pristine MWCNT",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_60"
+  },
+  {
+    "subject": "the improved efficiency of the SnS/MWCNT nanocomposite samples",
+    "predicate": "归因于",
+    "object": "the elevated voltage and the current density readings achieved for the pure specimens",
+    "source_text_id": "Improved performance of SnSMWCNT heterostructures for photocatalytic, energy generation and supercapacitors applications.json_60"
+  }
+]
