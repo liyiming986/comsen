@@ -10,7 +10,7 @@
 
 * **版本控制**：严格遵循 Git 工作流，通过 `git status` 监控状态，规范执行 `git add` 与 `git commit` 操作，确保代码资产的安全管理。
 
-* **模型接口调试**：使用 CherryStudio 进行 DeepSeek API 的前期测试与调试。在集成前，通过 `curl` 命令验证接口连通性与鉴权机制，确保下游任务调用的稳定性。
+* **模型接口调试**：使用 DeepSeek API。
 
 ## 2. 非结构化数据处理与标准化
 
@@ -33,31 +33,19 @@
 
 
 ```
-class PDFParser:
-
-&#x20;   def parse\_pdf(self, pdf\_path: str) -> Dict\[str, Any]:
-
-&#x20;       """
-
-&#x20;       解析PDF文档，提取元数据及正文内容。
-
-&#x20;       返回包含 metadata 和 content 的结构化字典。
-
-&#x20;       """
-
-&#x20;       with open(pdf\_path, 'rb') as file:
-
-&#x20;           reader = PdfReader(file)
-
-&#x20;           return {
-
-&#x20;               "metadata": self.\_extract\_metadata(reader),
-
-&#x20;               "content": self.\_extract\_content(reader),
-
-&#x20;               "page\_count": len(reader.pages)
-
-&#x20;           }
+class PDFParser:​
+    def parse_pdf(self, pdf_path: str) -> Dict[str, Any]:​
+        """​
+        解析PDF文档，提取元数据及正文内容。​
+        返回包含 metadata 和 content 的结构化字典。​
+        """​
+        with open(pdf_path, 'rb') as file:​
+            reader = PdfReader(file)​
+            return {​
+                "metadata": self._extract_metadata(reader),​
+                "content": self._extract_content(reader),​
+                "page_count": len(reader.pages)​
+            }
 ```
 
 ### 2.2 数据序列化
@@ -70,21 +58,13 @@ class PDFParser:
 
 ```
 {
-
-&#x20; "source\_text\_id": "paper\_1\_page\_1\_paragraph\_1",
-
-&#x20; "text": "In this work, we demonstrate the improved performance of SnSMWCNT...",
-
-&#x20; "metadata": {
-
-&#x20;   "paper\_id": "paper\_1",
-
-&#x20;   "page": 1,
-
-&#x20;   "paragraph\_index": 1
-
-&#x20; }
-
+  "source_text_id": "paper_1_page_1_paragraph_1",
+  "text": "In this work, we demonstrate the improved performance of SnSMWCNT...",
+  "metadata": {
+    "paper_id": "paper_1",
+    "page": 1,
+    "paragraph_index": 1
+  }
 }
 ```
 
@@ -138,15 +118,10 @@ class PDFParser:
 
 ```
 session.run(
-
-&#x20;   "MERGE (s:Entity {id: \$subject\_id, name: \$subject}) "
-
-&#x20;   "MERGE (o:Entity {id: \$object\_id, name: \$object}) "
-
-&#x20;   "MERGE (s)-\[r:RELATION {id: \$rel\_id, type: \$predicate, source\_text\_id: \$source}]->(o)",
-
-&#x20;   \# ... 参数绑定 ...
-
+    "MERGE (s:Entity {id: $subject_id, name: $subject}) "
+    "MERGE (o:Entity {id: $object_id, name: $object}) "
+    "MERGE (s)-[r:RELATION {id: $rel_id, type: $predicate, source_text_id: $source}]->(o)",
+    # ... 参数绑定 ...
 )
 ```
 
@@ -209,5 +184,3 @@ session.run(
 ### 8.2 总结与展望
 
 本项目验证了 Graph RAG 架构相较于传统 RAG 的优势。引入知识图谱有效地保留了数据间的显式关联，结合向量检索技术，在保证检索广度的同时大幅提升了精度与上下文连贯性。该架构为处理复杂领域知识问答提供了可行的技术路径。
-
-> （注：文档部分内容可能由 AI 生成）
